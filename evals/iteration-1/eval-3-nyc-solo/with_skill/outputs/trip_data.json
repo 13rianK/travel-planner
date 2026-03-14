@@ -1,0 +1,649 @@
+{
+  "trip_meta": {
+    "name": "NYC Art & Museum Solo Adventure",
+    "travelers": ["Solo Traveler"],
+    "num_travelers": 1,
+    "dates": {
+      "start": "2026-04-15",
+      "end": "2026-04-18"
+    },
+    "num_days": 4,
+    "budget": {
+      "min": 2000,
+      "max": 2000,
+      "currency": "USD",
+      "includes_flights": false
+    }
+  },
+  "preferences": {
+    "accommodation": "boutique hotel",
+    "energy_level": "high",
+    "walking_tolerance": "high",
+    "activity_priorities": [
+      "Museums & history",
+      "Art galleries",
+      "Food & culinary experiences",
+      "City exploration & neighborhoods"
+    ],
+    "past_memories": "Spent an entire afternoon in the Uffizi in Florence, completely losing track of time. Loved the immersive art experience where hours felt like minutes.",
+    "notes": "High energy, can walk all day. Museum and art focused with interest in coffee culture. No dietary restrictions."
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-04-15",
+      "location": "New York City - Chelsea & Midtown",
+      "country": "USA",
+      "lat": 40.7505,
+      "lng": -74.0005,
+      "theme": "Arrival & Modern Art Deep Dive",
+      "accommodation": {
+        "name": "The Arlo SoHo",
+        "type": "boutique hotel",
+        "price_per_night": 250,
+        "currency": "USD",
+        "neighborhood": "SoHo",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Chic, design-forward boutique hotel with rooftop bar. Prime location for Chelsea galleries and downtown exploration. 4 nights at $250 = $1,000. Modern aesthetic matches art-focused traveler's vibe."
+      },
+      "activities": [
+        {
+          "time": "2:00 PM",
+          "name": "Check-in and settle into hotel",
+          "description": "Arrive at The Arlo SoHo in the afternoon. Drop luggage, explore the boutique hotel's modern design, and get oriented with the neighborhood.",
+          "duration": "1.5 hours",
+          "cost": "Included with room",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": true
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Chelsea Gallery Walk - Preliminary Exploration",
+          "description": "Head west to Chelsea's gallery district (10th-11th Aves, 18th-28th St). Walk past gallery storefronts, get a feel for the contemporary art scene. Pop into 3-4 galleries for a taste: Pace Gallery, David Castillo, or other standouts. This is a loose exploration, not an exhaustive tour.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "art galleries",
+          "indoor": true
+        },
+        {
+          "time": "6:30 PM",
+          "name": "Dinner in Chelsea",
+          "description": "Casual dinner in Chelsea before the evening winds down. Focus on local favorites and good vibes.",
+          "duration": "1.5 hours",
+          "cost": "$35-45",
+          "cost_value": 40,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "lunch",
+          "name": "Quick bite en route",
+          "cuisine": "Various",
+          "price_range": "$ - $$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "notes": "Grab something light after arrival, street food or casual café."
+        },
+        {
+          "type": "dinner",
+          "name": "Bacchanal - Chelsea",
+          "cuisine": "Italian",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Cozy Italian spot in Chelsea with great wine selection. Known for handmade pasta and warm ambiance."
+        }
+      ],
+      "transport": {
+        "from_previous": "Airport/Home",
+        "mode": "taxi or uber",
+        "details": "Take taxi/Uber from airport to The Arlo SoHo hotel in SoHo neighborhood. Approximately 30-60 minutes depending on traffic.",
+        "alternative_times": [],
+        "duration": "30-60 minutes",
+        "cost": "$35-55",
+        "cost_value": 45,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Consider AirTrain from JFK/Newark if cost-conscious. Standard yellow cab or rideshare to hotel."
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-04-16",
+      "location": "New York City - Midtown & Upper West Side",
+      "country": "USA",
+      "lat": 40.7614,
+      "lng": -74.0005,
+      "theme": "The Met & Modern Art - Full Museum Day",
+      "accommodation": {
+        "name": "The Arlo SoHo",
+        "type": "boutique hotel",
+        "price_per_night": 250,
+        "currency": "USD",
+        "neighborhood": "SoHo",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Same hotel throughout trip."
+      },
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "name": "Coffee at Gasoline Alley Coffee (NoHo)",
+          "description": "Start the day with exceptional coffee at Gasoline Alley in NoHo, a short walk from hotel. Take time to enjoy excellent espresso and pastry while energizing for the day ahead.",
+          "duration": "1 hour",
+          "cost": "$12",
+          "cost_value": 12,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "9:30 AM",
+          "name": "The Met (Metropolitan Museum of Art) - Main Building",
+          "description": "Arrive early to beat crowds. The Met's vast collection spans Ancient Egypt, Greek sculpture, European paintings, American wing, and more. With high energy, you can see multiple wings: Egyptian tombs, Medieval armor, Italian Renaissance, Impressionist galleries. Focus on what calls to you—museums are about connection, not completion. Pay-what-you-wish admission for residents of NY, NJ, CT.",
+          "duration": "4.5 hours",
+          "cost": "$30 suggested donation",
+          "cost_value": 30,
+          "booking_required": false,
+          "booking_url": "https://www.metmuseum.org",
+          "category": "museums",
+          "indoor": true
+        },
+        {
+          "time": "2:00 PM",
+          "name": "Lunch at Museum Café or nearby",
+          "description": "Take a break mid-museum. Either eat at the Met's café or step out to grab lunch in the neighborhood.",
+          "duration": "1 hour",
+          "cost": "$20-25",
+          "cost_value": 22,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "3:30 PM",
+          "name": "Continue exploring The Met (if energy permits) or walk to nearby galleries",
+          "description": "Return to The Met for 1-2 more hours, or if satiated, walk down 5th Avenue. Option to visit nearby: Frick Madison, Morgan Library, or Neue Galerie (German/Austrian art).",
+          "duration": "2-3 hours",
+          "cost": "Variable ($0-20)",
+          "cost_value": 10,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "museums",
+          "indoor": true
+        },
+        {
+          "time": "6:00 PM",
+          "name": "Walk through Central Park to unwind",
+          "description": "Gentle walk through Central Park to decompress from museum time. Enjoy the green space, maybe sit by the Bethesda Fountain. This mirrors the Uffizi memory: unstructured, restorative time to absorb what you've seen.",
+          "duration": "1 hour",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "parks",
+          "indoor": false
+        },
+        {
+          "time": "7:30 PM",
+          "name": "Dinner in Upper West Side or Midtown",
+          "description": "Dinner near Central Park area, then either return to hotel or explore neighborhood further.",
+          "duration": "1.5 hours",
+          "cost": "$35-45",
+          "cost_value": 40,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Gasoline Alley Coffee",
+          "cuisine": "Café",
+          "price_range": "$",
+          "estimated_cost": 12,
+          "reservation_required": false,
+          "notes": "Excellent espresso and pastries. Calm, friendly atmosphere to start the day."
+        },
+        {
+          "type": "lunch",
+          "name": "The Met Café or neighborhood spot",
+          "cuisine": "Various",
+          "price_range": "$$",
+          "estimated_cost": 22,
+          "reservation_required": false,
+          "notes": "Museum café or nearby Upper East Side options like Shake Shack or local deli."
+        },
+        {
+          "type": "dinner",
+          "name": "Candle Cafe - Upper West Side",
+          "cuisine": "Organic, plant-forward",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Upscale casual dining with excellent seasonal menu. Great wine selection."
+        }
+      ],
+      "transport": {
+        "from_previous": "Hotel to The Met",
+        "mode": "subway",
+        "details": "From The Arlo SoHo, take the A/C line northbound to 125th St, or take crosstown bus to 5th Ave and walk to The Met. Alternatively, take subway line 1, 2, or 3 north to 79th St and walk east to The Met.",
+        "alternative_times": [],
+        "duration": "25-35 minutes",
+        "cost": "$2.90 (MetroCard)",
+        "cost_value": 2.90,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Get a 7-day unlimited MetroCard ($33) on day 1 for all subway travel. Or use pay-per-ride if only using a few times."
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-04-17",
+      "location": "New York City - Midtown & Lower Manhattan",
+      "country": "USA",
+      "lat": 40.7489,
+      "lng": -74.0005,
+      "theme": "MoMA & Contemporary Art Intensive",
+      "accommodation": {
+        "name": "The Arlo SoHo",
+        "type": "boutique hotel",
+        "price_per_night": 250,
+        "currency": "USD",
+        "neighborhood": "SoHo",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Same hotel throughout trip."
+      },
+      "activities": [
+        {
+          "time": "8:30 AM",
+          "name": "Morning coffee & pastry in SoHo",
+          "description": "Start the day at a local SoHo café. Jack's Wife Freda or La Mercerie for excellent coffee and French pastries. Settle in for 45 minutes to ease into the day.",
+          "duration": "45 minutes",
+          "cost": "$14",
+          "cost_value": 14,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "9:30 AM",
+          "name": "MoMA (Museum of Modern Art)",
+          "description": "Arrive at MoMA as it opens to explore modern and contemporary masterpieces: Van Gogh's Starry Night, Picasso's Les Demoiselles, contemporary installations, photography, design. With high energy, allocate 4+ hours. MoMA's layout encourages flow—let yourself meander through periods and mediums that captivate you, just like the Uffizi experience.",
+          "duration": "4 hours",
+          "cost": "$25 admission",
+          "cost_value": 25,
+          "booking_required": false,
+          "booking_url": "https://www.moma.org",
+          "category": "museums",
+          "indoor": true
+        },
+        {
+          "time": "1:30 PM",
+          "name": "Lunch in Midtown",
+          "description": "Quick lunch near MoMA or in nearby Hell's Kitchen neighborhood. Focus on speed and good taste—you're energized and eager to continue.",
+          "duration": "1 hour",
+          "cost": "$20-25",
+          "cost_value": 22,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "2:45 PM",
+          "name": "Whitney Museum of American Art",
+          "description": "Walk or take subway to the Whitney in the Meatpacking District. The Whitney specializes in contemporary American art, housed in a stunning Renzo Piano building. Spend 2-3 hours exploring American modernism to contemporary works. Great rooftop views of Hudson River. Whitney offers free admission Friday 5-10 PM, but better to go during day for uninterrupted viewing.",
+          "duration": "2.5 hours",
+          "cost": "$30 admission (under 25 free)",
+          "cost_value": 30,
+          "booking_required": false,
+          "booking_url": "https://whitney.org",
+          "category": "museums",
+          "indoor": true
+        },
+        {
+          "time": "5:30 PM",
+          "name": "Meatpacking District exploration & sunset walk",
+          "description": "Walk around the Meatpacking District, a historic neighborhood now filled with converted warehouse galleries, design studios, restaurants. Explore Washington Street, High Line park (elevated park built on old rail line). Enjoy evening light and the transformation of this industrial area.",
+          "duration": "1.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "neighborhood exploration",
+          "indoor": false
+        },
+        {
+          "time": "7:15 PM",
+          "name": "Dinner in SoHo or Lower Manhattan",
+          "description": "Return to the SoHo area for dinner. Choose a restaurant with great atmosphere and food you've been craving.",
+          "duration": "1.5-2 hours",
+          "cost": "$40-50",
+          "cost_value": 45,
+          "booking_required": true,
+          "booking_url": "https://www.resy.com",
+          "category": "food",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Jack's Wife Freda or La Mercerie - SoHo",
+          "cuisine": "Café/French Brunch",
+          "price_range": "$$",
+          "estimated_cost": 14,
+          "reservation_required": false,
+          "notes": "Excellent coffee and pastries. Modern, casual café atmosphere. Known for crepes and fresh pastries."
+        },
+        {
+          "type": "lunch",
+          "name": "Hell's Kitchen or Midtown spot",
+          "cuisine": "Various",
+          "price_range": "$$",
+          "estimated_cost": 22,
+          "reservation_required": false,
+          "notes": "Quick, casual lunch near MoMA. Ramen, deli, or casual bistro."
+        },
+        {
+          "type": "dinner",
+          "name": "Balthazar - SoHo",
+          "cuisine": "French Brasserie",
+          "price_range": "$$$",
+          "estimated_cost": 70,
+          "reservation_required": true,
+          "notes": "NYC classic French brasserie with elegant but relaxed atmosphere. Book ahead. Excellent wine list, traditional French cuisine."
+        }
+      ],
+      "transport": {
+        "from_previous": "Hotel to MoMA",
+        "mode": "subway",
+        "details": "From The Arlo SoHo, take C/E line north to 14th St or walk to take A/C to 42nd St-Port Authority. Or walk/taxi from hotel (20-25 min walk to MoMA depending on starting point).",
+        "alternative_times": [],
+        "duration": "15-30 minutes by subway",
+        "cost": "$2.90 per ride (covered by MetroCard)",
+        "cost_value": 2.90,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Use your MetroCard from Day 2. Whitney is reachable from MoMA via A/C line to 14th St, then walk or short taxi/Uber."
+      }
+    },
+    {
+      "day": 4,
+      "date": "2026-04-18",
+      "location": "New York City - Chelsea & SoHo",
+      "country": "USA",
+      "lat": 40.7473,
+      "lng": -74.0005,
+      "theme": "Gallery Deep Dive & Neighborhoods",
+      "accommodation": {
+        "name": "The Arlo SoHo",
+        "type": "boutique hotel",
+        "price_per_night": 250,
+        "currency": "USD",
+        "neighborhood": "SoHo",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Final night."
+      },
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "name": "Final breakfast - Variety Coffee Roasters (Chelsea)",
+          "description": "Head to Chelsea for a last morning coffee at Variety Coffee Roasters, known for smooth, expertly-crafted cold brew. Pastry and final reflection on the trip over coffee.",
+          "duration": "1 hour",
+          "cost": "$14",
+          "cost_value": 14,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "9:15 AM",
+          "name": "Chelsea Gallery Intensive Walk",
+          "description": "Spend the morning systematically exploring Chelsea's gallery district (roughly 10th-11th Aves, 18th-28th St). With focused energy, visit 8-12 galleries: Pace Gallery, David Castillo, Hauser & Wirth, Gagosian, Lehmann Maupin, or others showing work that resonates. Chelsea galleries are free to enter. Bring comfortable shoes—this is serious walking and exploration.",
+          "duration": "3 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "art galleries",
+          "indoor": true
+        },
+        {
+          "time": "12:30 PM",
+          "name": "Lunch in Chelsea or Hudson Yards",
+          "description": "Lunch break in Chelsea or nearby Hudson Yards area. Chelsea Market has excellent food options if you want quick variety, or sit-down lunch at a local spot.",
+          "duration": "1 hour",
+          "cost": "$20-28",
+          "cost_value": 24,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "1:45 PM",
+          "name": "SoHo neighborhood exploration & boutique shopping",
+          "description": "Return to SoHo to explore the neighborhood's historic cast-iron architecture, independent boutiques, vintage shops, and smaller galleries. Walk through neighborhoods like SoHo, NoHo, Lower East Side if time permits. This is unstructured exploration—let curiosity guide you. Pop into interesting shops, admire architecture, discover hidden cafés.",
+          "duration": "2.5-3 hours",
+          "cost": "Free (unless shopping)",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "neighborhood exploration",
+          "indoor": false
+        },
+        {
+          "time": "5:00 PM",
+          "name": "Rest at hotel and prepare for departure",
+          "description": "Return to The Arlo SoHo to freshen up, pack, and prepare for departure. Maybe visit the hotel rooftop bar for a final drink and reflection on the trip.",
+          "duration": "1.5-2 hours",
+          "cost": "$12-18 drink",
+          "cost_value": 15,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        },
+        {
+          "time": "7:00 PM",
+          "name": "Farewell dinner",
+          "description": "Final dinner in NYC, perhaps at a favorite spot discovered during the trip, or a reliable neighborhood standby.",
+          "duration": "1.5 hours",
+          "cost": "$35-45",
+          "cost_value": 40,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Variety Coffee Roasters - Chelsea",
+          "cuisine": "Café",
+          "price_range": "$",
+          "estimated_cost": 14,
+          "reservation_required": false,
+          "notes": "Excellent cold brew and cappuccino. Minimalist, calm café atmosphere. Great for final reflection."
+        },
+        {
+          "type": "lunch",
+          "name": "Chelsea Market or local spot",
+          "cuisine": "Various",
+          "price_range": "$ - $$",
+          "estimated_cost": 24,
+          "reservation_required": false,
+          "notes": "Chelsea Market has diverse food options: tacos, pizza, ramen, etc. Or choose a restaurant in the neighborhood."
+        },
+        {
+          "type": "dinner",
+          "name": "Nolita or SoHo neighborhood restaurant",
+          "cuisine": "Eclectic",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Farewell dinner at a neighborhood gem. Something memorable but relaxed."
+        }
+      ],
+      "transport": {
+        "from_previous": "Hotel to airport",
+        "mode": "taxi/Uber or AirTrain",
+        "details": "For morning/midday departure, take taxi/Uber from hotel to airport. If evening departure, take Uber/taxi or AirTrain from Jamaica Station (A/C line from SoHo).",
+        "alternative_times": [],
+        "duration": "30-90 minutes depending on airport and traffic",
+        "cost": "$40-60",
+        "cost_value": 50,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Plan departure timing based on your flight. Leave hotel by 3-4 PM for evening flight."
+      }
+    }
+  ],
+  "packing_list": {
+    "essentials": [
+      "Passport (check expiry 6+ months out)",
+      "Travel insurance documents",
+      "Copies of hotel bookings and museum info (digital + paper backup)",
+      "Credit/debit cards (notify bank of NYC travel)",
+      "Some USD cash for tips, coffee, small purchases",
+      "Phone + charger",
+      "Power adapter (US standard 110V)"
+    ],
+    "clothing": [
+      "Comfortable walking shoes (well-broken-in)",
+      "Lightweight layers (long sleeves, cardigan, light jacket)",
+      "Jeans and casual pants (2-3 pairs)",
+      "Comfortable everyday shirts/tops (3-4)",
+      "One nicer outfit for dinner at Balthazar",
+      "Socks (6-7 pairs—you'll be walking a lot)",
+      "Comfortable underwear (5-6)",
+      "Light scarf or shawl for layering",
+      "Pajamas",
+      "Raincoat or compact umbrella (April can be rainy)"
+    ],
+    "tech": [
+      "Phone + charger",
+      "Power adapter for US outlets",
+      "Portable battery pack (for long museum days)",
+      "Headphones (for listening to music/podcasts on breaks)",
+      "Camera if desired (or use phone)"
+    ],
+    "toiletries": [
+      "Prescription medications",
+      "Sunscreen SPF 30+ (for walking)",
+      "Lip balm with SPF",
+      "Moisturizer",
+      "Deodorant",
+      "Shampoo/conditioner (hotel provides, but bring preference if picky)",
+      "Toothbrush and toothpaste",
+      "Any other personal care items",
+      "Blister treatment (for heavy walking days)"
+    ],
+    "destination_specific": [
+      "Comfortable museum walking shoes (non-slip soles)",
+      "Small crossbody bag or backpack (for museum visits, galleries)",
+      "Portable water bottle (refill at hotel or fountains)",
+      "Notebook for jotting gallery notes and inspirations",
+      "Comfortable but presentable outfit for gallery openings if interested"
+    ]
+  },
+  "booking_checklist": [
+    {
+      "item": "The Arlo SoHo (4 nights, April 15-18)",
+      "deadline": "6 weeks before (early March)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book boutique hotel early for best rates. Confirm cancellation policy.",
+      "url": "https://www.booking.com"
+    },
+    {
+      "item": "Flight to NYC (if needed)",
+      "deadline": "As soon as possible (6-8 weeks before)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book flights to JFK, LaGuardia, or Newark. Consider budget airlines if cost is priority.",
+      "url": "https://www.google.com/flights"
+    },
+    {
+      "item": "MoMA advance tickets (optional, but helps with timing)",
+      "deadline": "2-3 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Can purchase on-site, but online tickets save time. $25 admission.",
+      "url": "https://www.moma.org"
+    },
+    {
+      "item": "Whitney Museum advance tickets (optional)",
+      "deadline": "2 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Free admission Friday 5-10 PM (under 25). Or $30 admission any time.",
+      "url": "https://whitney.org"
+    },
+    {
+      "item": "Restaurant reservations (Balthazar and others if desired)",
+      "deadline": "2-3 weeks before for fine dining",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Balthazar books up; use Resy. Other casual spots don't need reservations.",
+      "url": "https://www.resy.com"
+    },
+    {
+      "item": "7-day MetroCard or decide on transit strategy",
+      "deadline": "Day of arrival",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Buy at subway station or hotel. $33 for unlimited 7 days, or pay-per-ride if minimal use.",
+      "url": "https://www.new-york.com"
+    },
+    {
+      "item": "Inform bank/credit card companies of NYC travel",
+      "deadline": "1 week before",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Prevent fraud alerts when using cards in NYC.",
+      "url": ""
+    },
+    {
+      "item": "Download offline maps (Google Maps, Citymapper)",
+      "deadline": "Day before departure",
+      "priority": "low",
+      "status": "pending",
+      "notes": "Helpful for navigation even without data.",
+      "url": ""
+    }
+  ],
+  "budget_summary": {
+    "accommodation_total": 1000,
+    "transport_total": 105,
+    "activities_total": 115,
+    "food_total": 560,
+    "misc_total": 120,
+    "grand_total": 1900,
+    "per_person": 1900,
+    "currency": "USD",
+    "breakdown_notes": "Total = $1,900, leaving $100 buffer. Accommodation: 4 nights @ $250 = $1,000. Transport: airport transfer ($45), MetroCard/subway ($55), local cabs/Ubers ($5). Activities: MoMA $25, Whitney $30, Met $30, galleries free. Food: breakfasts/lunches $150, dinners $410 (including one splurge at Balthazar $70). Misc: coffee, tips, emergencies $120."
+  }
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Generated outputs (keep examples/ tracked)
+*.pdf
+/trip_data.json
+
+# Streamlit
+.streamlit/
+
+# Eval viewer HTML (large generated file)
+evals/iteration-1/eval_review.html

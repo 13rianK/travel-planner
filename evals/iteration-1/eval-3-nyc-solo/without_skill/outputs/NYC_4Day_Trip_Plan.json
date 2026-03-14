@@ -1,0 +1,493 @@
+{
+  "trip_overview": {
+    "title": "4-Day Solo Art & Exploration Trip to New York City",
+    "dates": "April 2026",
+    "duration": "4 days",
+    "traveler_type": "High-energy solo traveler, museum/art enthusiast",
+    "total_budget": "$2000",
+    "budget_breakdown": {
+      "hotel": "$500",
+      "museums_galleries": "$250",
+      "meals": "$400",
+      "coffee_shops": "$100",
+      "transportation": "$50",
+      "activities_miscellaneous": "$150",
+      "emergency_buffer": "$550"
+    }
+  },
+  "hotel_recommendation": {
+    "name": "The Kixby",
+    "location": "Midtown Manhattan",
+    "price_per_night": "$190",
+    "total_nights": 3,
+    "total_hotel_cost": "$570",
+    "description": "Modern boutique hotel with prime location",
+    "amenities": ["Free WiFi", "24/7 fitness center", "In-room dining"],
+    "proximity": {
+      "to_empire_state_building": "1 block",
+      "to_times_square": "0.5 miles",
+      "to_central_park": "0 miles",
+      "to_moma": "1.5 miles south via subway"
+    },
+    "check_in": "3:00 PM",
+    "check_out": "11:00 AM"
+  },
+  "transportation": {
+    "arrival": "Assume arrival at major airport (JFK/LGA/EWR)",
+    "getting_to_hotel": "Take OMNY card or credit/debit card - tap to pay $3 per subway ride",
+    "daily_transport": {
+      "method": "NYC Subway and walking",
+      "cost_per_ride": "$3",
+      "omny_card_cost": "$2",
+      "weekly_cap": "$35 for unlimited rides"
+    },
+    "estimated_subway_rides": 15,
+    "estimated_transport_cost_4_days": "$50"
+  },
+  "day_1": {
+    "title": "Art Immersion: Lower East Side & East Village",
+    "date": "Day 1 - Afternoon & Evening",
+    "theme": "Neighborhood exploration and contemporary art introduction",
+    "morning_note": "Assume late arrival. Settle into The Kixby, freshen up.",
+    "itinerary": [
+      {
+        "time": "3:00 PM - 4:00 PM",
+        "activity": "Check in at The Kixby",
+        "location": "Midtown Manhattan",
+        "cost": "$0",
+        "notes": "Settle in, freshen up, plan the evening"
+      },
+      {
+        "time": "4:30 PM - 5:30 PM",
+        "activity": "First coffee: Felix Roasting Company",
+        "location": "Soho/Noho",
+        "address": "Multiple NYC locations (Soho, Noho, Nomad)",
+        "cost": "$7",
+        "notes": "Specialty coffee in a regal cafe setting. Experience high-end specialty coffee culture."
+      },
+      {
+        "time": "6:00 PM - 8:30 PM",
+        "activity": "Walking tour: East Village & Lower East Side neighborhoods",
+        "location": "East Village/Lower East Side",
+        "cost": "$0",
+        "duration": "2.5 hours",
+        "highlights": [
+          "St Mark's Church-in-the-Bowery (iconic 1799 building)",
+          "Tompkins Square Park (East Village's living room)",
+          "historic tenement buildings",
+          "street art and murals",
+          "vintage shops and independent bookstores"
+        ],
+        "notes": "High-energy walking through artsy, eclectic neighborhoods. Explore at leisure."
+      },
+      {
+        "time": "8:30 PM - 10:00 PM",
+        "activity": "Dinner: Affordable East Village eatery",
+        "location": "East Village",
+        "suggested_cuisine": "Asian fusion or Italian",
+        "cost": "$25",
+        "notes": "Get dinner in the neighborhood before heading back. Pizza or noodles are great budget options."
+      }
+    ],
+    "day_total_cost": "$32",
+    "walking_distance": "~3-4 miles"
+  },
+  "day_2": {
+    "title": "Master Art Museums Day 1: MoMA & Chelsea Galleries",
+    "date": "Day 2 - Full Day",
+    "theme": "Major museum experience and contemporary art galleries",
+    "itinerary": [
+      {
+        "time": "8:00 AM - 9:00 AM",
+        "activity": "Morning coffee & breakfast",
+        "location": "Near hotel (Midtown)",
+        "suggested_venue": "Any nearby cafe",
+        "cost": "$12",
+        "notes": "Fuel up for a big museum day. Grab coffee and quick breakfast."
+      },
+      {
+        "time": "9:30 AM - 1:00 PM",
+        "activity": "MoMA (Museum of Modern Art)",
+        "location": "11 W 53rd St, Manhattan",
+        "admission": "$30",
+        "hours": "10:30 AM - 5:30 PM (last entry 4:30 PM)",
+        "friday_extended": "Fridays 10:30 AM - 8:30 PM",
+        "cost": "$30",
+        "duration": "3.5 hours",
+        "what_to_see": [
+          "Current exhibitions: 'Crafting Modernity: Design in Latin America 1940-1980' through September 22",
+          "Upcoming: 'Kathe Kollwitz' opening March 31",
+          "Permanent collections: Paintings, sculptures, photographs, films, design"
+        ],
+        "tips": [
+          "Arrive at opening to beat crowds",
+          "Pick up map at entrance",
+          "Audio guide recommended (additional cost)",
+          "Highlights: Van Gogh's Starry Night, Monet water lilies, Picasso, Dalí"
+        ]
+      },
+      {
+        "time": "1:15 PM - 2:15 PM",
+        "activity": "Lunch near MoMA",
+        "location": "Midtown (near MoMA)",
+        "suggested_option": "Restaurant Week or casual eatery",
+        "cost": "$20",
+        "notes": "Light lunch. Many casual options near the museum."
+      },
+      {
+        "time": "2:30 PM - 5:30 PM",
+        "activity": "Chelsea Gallery District walking tour",
+        "location": "Chelsea (18th-28th Street, 10th-11th Avenue)",
+        "cost": "$0",
+        "duration": "3 hours",
+        "major_galleries": [
+          "Hauser & Wirth 18th Street - Glenn Ligon exhibition (January 15 - April 4, 2026)",
+          "Lisson Gallery - Anish Kapoor mirror works (February 11 - April 11, 2026)",
+          "Dia Chelsea - Contemporary art space",
+          "Multiple smaller galleries and artist studios"
+        ],
+        "notes": [
+          "Most galleries free admission",
+          "Walk between galleries at own pace",
+          "Stop to explore interesting spaces",
+          "Typical gallery visit: 15-30 minutes each"
+        ]
+      },
+      {
+        "time": "5:45 PM - 7:00 PM",
+        "activity": "Coffee break: Specialty coffee in Chelsea/West Village",
+        "location": "Chelsea/West Village",
+        "suggested_venue": "Any local coffee shop",
+        "cost": "$7"
+      },
+      {
+        "time": "7:30 PM - 9:30 PM",
+        "activity": "Dinner in West Village or Chelsea",
+        "location": "West Village/Chelsea",
+        "suggested_cuisine": "Italian, French, or modern American",
+        "cost": "$30",
+        "notes": "More upscale dinner in this trendy neighborhood. Good restaurants throughout."
+      }
+    ],
+    "day_total_cost": "$129",
+    "walking_distance": "~6-7 miles",
+    "tips": "Wear comfortable shoes. This is a full art immersion day!"
+  },
+  "day_3": {
+    "title": "Museum Day 2: The Met & Upper East Side",
+    "date": "Day 3 - Full Day",
+    "theme": "World-class museum and upscale neighborhood exploration",
+    "itinerary": [
+      {
+        "time": "8:00 AM - 8:45 AM",
+        "activity": "Early morning coffee and breakfast",
+        "location": "Near hotel or on the way",
+        "cost": "$12",
+        "notes": "Get energized early. The Met has much to explore."
+      },
+      {
+        "time": "9:00 AM - 1:30 PM",
+        "activity": "The Metropolitan Museum of Art",
+        "location": "1000 Fifth Avenue, Upper East Side",
+        "admission": "$30",
+        "hours": "10:00 AM - 5:00 PM",
+        "friday_saturday": "Fridays & Saturdays 10:00 AM - 9:00 PM",
+        "cost": "$30",
+        "duration": "4.5 hours",
+        "what_to_see": [
+          "Over 2 million artworks spanning 5,000 years",
+          "Egyptian mummies and tomb treasures",
+          "European paintings masterpieces",
+          "Medieval art and armor",
+          "Asian art collections",
+          "American wing"
+        ],
+        "tips": [
+          "Plan your route based on interests",
+          "The Great Hall is stunning",
+          "Audio guides available",
+          "Multiple cafes inside for breaks",
+          "Roof garden seasonal (worth visiting if open)"
+        ]
+      },
+      {
+        "time": "1:45 PM - 2:45 PM",
+        "activity": "Lunch at The Met or nearby",
+        "location": "Upper East Side",
+        "suggested_option": "The Met cafeteria or nearby restaurant",
+        "cost": "$22"
+      },
+      {
+        "time": "3:00 PM - 5:00 PM",
+        "activity": "Whitney Museum of American Art",
+        "location": "99 Gansevoort Street, Meatpacking District",
+        "admission": "$25",
+        "special_admission": "Free Friday 5-10 PM, Free 2nd Sunday, FREE for ages 25 and under",
+        "hours": "10:30 AM - 6:00 PM (closed Tuesdays)",
+        "friday_evening": "Friday 10:30 AM - 10:00 PM",
+        "cost": "$25",
+        "duration": "2 hours",
+        "what_to_see": [
+          "American art from 20th century to present",
+          "Photography collections",
+          "Contemporary installations",
+          "Ground floor free admission always"
+        ],
+        "tips": [
+          "Outdoor sculpture platform with Hudson River views",
+          "Modern building by Renzo Piano",
+          "Excellent for contemporary art enthusiasts"
+        ]
+      },
+      {
+        "time": "5:15 PM - 6:15 PM",
+        "activity": "Walk: Meatpacking District & High Line",
+        "location": "Meatpacking/Chelsea",
+        "cost": "$0",
+        "duration": "1 hour",
+        "notes": "Stroll the elevated High Line park. Urban gardens, views, shops along the way."
+      },
+      {
+        "time": "6:30 PM - 7:00 PM",
+        "activity": "Coffee break",
+        "location": "Meatpacking/Chelsea",
+        "cost": "$7"
+      },
+      {
+        "time": "7:30 PM - 9:00 PM",
+        "activity": "Dinner in Meatpacking or back near hotel",
+        "location": "Meatpacking District or Midtown",
+        "cost": "$28"
+      }
+    ],
+    "day_total_cost": "$154",
+    "walking_distance": "~5-6 miles",
+    "notes": "Expect museum fatigue but totally worth it. Wear very comfortable shoes!"
+  },
+  "day_4": {
+    "title": "Nolita & SoHo: Galleries, Shopping & Hidden Gems",
+    "date": "Day 4 - Full Day (last day)",
+    "theme": "Charming neighborhoods, boutique galleries, independent shops",
+    "itinerary": [
+      {
+        "time": "8:00 AM - 9:00 AM",
+        "activity": "Leisurely breakfast in hotel area or nearby",
+        "location": "Midtown",
+        "cost": "$13",
+        "notes": "Relaxed start. Enjoy the last morning."
+      },
+      {
+        "time": "9:30 AM - 11:30 AM",
+        "activity": "Subway to Nolita (North of Little Italy)",
+        "location": "Nolita - Spring/Lafayette Streets",
+        "cost": "$3",
+        "notes": "Enter a charming neighborhood with European feel"
+      },
+      {
+        "time": "10:00 AM - 12:30 PM",
+        "activity": "Nolita exploration and independent galleries",
+        "location": "Nolita neighborhood",
+        "cost": "$0",
+        "duration": "2.5 hours",
+        "highlights": [
+          "Browse independent boutiques and vintage shops",
+          "Street art and murals",
+          "Independent galleries (Dia, smaller contemporary spaces)",
+          "Charming side streets with European architecture",
+          "Elizabeth Street and Mott Street pedestrian areas"
+        ],
+        "notes": "Walk at your own pace. Nolita feels like Paris or Rome mixed with NYC edge."
+      },
+      {
+        "time": "12:45 PM - 1:45 PM",
+        "activity": "Lunch at Nolita café or restaurant",
+        "location": "Nolita",
+        "suggested_cuisine": "Italian, Vietnamese, or modern American",
+        "cost": "$24",
+        "notes": "Plenty of excellent restaurants on side streets and main roads."
+      },
+      {
+        "time": "2:00 PM - 3:30 PM",
+        "activity": "Coffee break and exploration",
+        "location": "Nolita or adjacent SoHo",
+        "suggested_venue": "La Cabra or any specialty coffee shop",
+        "cost": "$8"
+      },
+      {
+        "time": "3:45 PM - 5:30 PM",
+        "activity": "SoHo walking and gallery browsing",
+        "location": "SoHo (South of Houston)",
+        "cost": "$0",
+        "duration": "1.75 hours",
+        "highlights": [
+          "Cast-iron architecture and cobblestone streets",
+          "High-end art galleries and artist studios",
+          "Designer boutiques and independent shops",
+          "Street-level galleries with emerging artists",
+          "Greene Street and Wooster Street main arteries"
+        ],
+        "notes": "SoHo is more touristy but architecturally stunning. Many galleries are free to browse."
+      },
+      {
+        "time": "5:45 PM - 6:45 PM",
+        "activity": "Last coffee or snack",
+        "location": "SoHo/Lower Manhattan",
+        "suggested_venue": "Any specialty coffee shop or bakery",
+        "cost": "$8"
+      },
+      {
+        "time": "7:00 PM - 8:30 PM",
+        "activity": "Final dinner in SoHo, Nolita, or Little Italy (adjacent)",
+        "location": "SoHo/Nolita/Little Italy",
+        "suggested_cuisine": "Italian, French, or fusion",
+        "cost": "$28",
+        "notes": "Celebratory final meal. Many excellent restaurants in these neighborhoods."
+      },
+      {
+        "time": "9:00 PM",
+        "activity": "Return to hotel and pack",
+        "location": "The Kixby",
+        "cost": "$0",
+        "notes": "Rest and prepare for checkout next morning"
+      }
+    ],
+    "day_total_cost": "$118",
+    "walking_distance": "~4-5 miles",
+    "notes": "Slower pace on final day but plenty of great art and exploration!"
+  },
+  "packing_list": {
+    "clothing": [
+      "1-2 lightweight jackets or cardigans (layering is key for April)",
+      "1 medium-weight jacket or sweater (for cooler mornings/evenings)",
+      "1 long trench coat or similar for variable weather",
+      "5-6 pairs of comfortable walking pants/jeans",
+      "2-3 casual shirts or blouses",
+      "4-5 lightweight tops (tank tops, t-shirts)",
+      "7 underwear and socks",
+      "1-2 dresses or nicer outfits for dinners",
+      "Comfortable walking shoes (at least 2 pairs - you'll be walking 5+ miles daily)",
+      "One pair of nicer shoes for evening dinners"
+    ],
+    "accessories": [
+      "Umbrella (rain frequent in April)",
+      "Lightweight scarf (for layering and wind)",
+      "Sunglasses (for sunny spring days)",
+      "Small crossbody bag for daily exploring",
+      "Day backpack (15-20L) - optional but helpful for long days"
+    ],
+    "toiletries": [
+      "Basic medications and vitamins",
+      "Sunscreen (SPF 30+)",
+      "Moisturizer (spring weather can be dry)",
+      "Lip balm with SPF",
+      "Deodorant",
+      "Hair care products"
+    ],
+    "tech_and_essentials": [
+      "Phone and charger",
+      "Power bank (optional - you'll be out all day)",
+      "Headphones (optional)",
+      "Camera (optional - smartphone is fine)",
+      "Reusable water bottle (NYC tap water is excellent)",
+      "OMNY card or credit/debit card for transit"
+    ],
+    "documents": [
+      "ID and passport (if arriving from abroad)",
+      "Travel confirmations",
+      "Travel insurance documents",
+      "Credit cards and emergency cash ($100-200)"
+    ],
+    "april_weather_notes": "April in NYC ranges from mid-50s to mid-70s F. Layering is essential. Waterproof shoes highly recommended due to frequent spring showers."
+  },
+  "budget_summary": {
+    "hotel": {
+      "description": "3 nights at The Kixby",
+      "cost": "$570",
+      "notes": "Boutique, well-located, includes amenities"
+    },
+    "museums_galleries": {
+      "moma": "$30",
+      "the_met": "$30",
+      "whitney": "$25",
+      "chelsea_galleries": "$0",
+      "nolita_soho_galleries": "$0",
+      "subtotal": "$85",
+      "notes": "Ground floor of Whitney always free, Chelsea galleries mostly free"
+    },
+    "meals": {
+      "breakfasts_4_days": "$52",
+      "lunches_4_days": "$66",
+      "dinners_4_days": "$111",
+      "subtotal": "$229",
+      "average_per_day": "$57"
+    },
+    "coffee_shops": {
+      "specialty_coffee_daily": "$30",
+      "average_per_visit": "$7-8",
+      "subtotal": "$30"
+    },
+    "transportation": {
+      "subway_rides": "$50",
+      "notes": "Approximately 15 rides at $3/ride, or get OMNY card and stay under $35/week cap"
+    },
+    "activities_miscellaneous": {
+      "walking_tours": "$0",
+      "neighborhood_exploration": "$0",
+      "miscellaneous": "$40",
+      "subtotal": "$40"
+    },
+    "total_actual_spent": "$1404",
+    "total_budget": "$2000",
+    "remaining_buffer": "$596",
+    "notes": "Comfortable budget with room for flexibility, extra meals, impulse gallery purchases, or emergency costs"
+  },
+  "day_by_day_cost_summary": {
+    "day_1": "$32",
+    "day_2": "$129",
+    "day_3": "$154",
+    "day_4": "$118",
+    "hotel_3_nights": "$570",
+    "total_4_day_trip": "$1403"
+  },
+  "additional_tips": {
+    "museum_strategy": [
+      "Book skip-the-line tickets online for major museums to save time",
+      "Visit museums on weekday mornings for smaller crowds",
+      "Focus on 3-4 galleries per visit rather than trying to see everything",
+      "Many museums have free hours - check websites in advance"
+    ],
+    "gallery_etiquette": [
+      "Galleries are free to enter and browse",
+      "No photography without permission",
+      "Staff are usually friendly - ask questions about artists",
+      "Gallery hours typically 10 AM - 6 PM, closed Sundays/Mondays"
+    ],
+    "coffee_culture": [
+      "Specialty coffee 8-10 per cappuccino/latte",
+      "Many cafes have pour-over and single-origin options",
+      "Tipping: $1-2 for counter service standard",
+      "WiFi usually available, seating plentiful"
+    ],
+    "walking_tips": [
+      "Wear broken-in comfortable shoes",
+      "NYC blocks are small - you can walk 1 mile in 15-20 minutes",
+      "Use Google Maps for navigation",
+      "Bring a reusable water bottle - tap water is excellent",
+      "Take breaks in parks, cafes, or museums when needed"
+    ],
+    "safety_and_logistics": [
+      "NYC is generally safe for solo travelers",
+      "Avoid isolated areas late at night",
+      "Keep valuables in inside pockets or crossbody bags",
+      "Public restrooms: coffee shops, museums, hotels",
+      "Emergency: Call 911 on any phone (no coins needed)"
+    ],
+    "money_saving": [
+      "NYC Restaurant Week in April offers good deals",
+      "Street pizza and affordable eats under $5",
+      "Free gallery admission and walking tours",
+      "Whitney Museum free Friday 5-10 PM, free for under 25",
+      "OMNY card offers weekly cap of $35 for unlimited subway/bus rides"
+    ]
+  }
+}

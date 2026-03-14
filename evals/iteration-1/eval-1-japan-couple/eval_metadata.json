@@ -1,0 +1,18 @@
+{
+  "eval_id": 1,
+  "eval_name": "japan-couple-10day",
+  "prompt": "10-day Japan trip for couple, food/temples/neighborhoods, moderate energy, hotels $150-250, $6K-9K budget",
+  "assertions": [
+    {"text": "Produced a trip_data.json with complete itinerary data", "type": "file_exists"},
+    {"text": "Produced a .docx itinerary document", "type": "file_exists"},
+    {"text": "Every day has accommodation details with hotel/Airbnb name and price", "type": "content_check"},
+    {"text": "Every day has 2+ activities with specific times", "type": "content_check"},
+    {"text": "Every day has meal recommendations with restaurant names", "type": "content_check"},
+    {"text": "Inter-city transport includes specific options with times and costs", "type": "content_check"},
+    {"text": "Includes a packing list", "type": "content_check"},
+    {"text": "Includes a booking checklist with priorities", "type": "content_check"},
+    {"text": "Includes a budget summary with category breakdown", "type": "content_check"},
+    {"text": "Budget estimate falls within stated budget range", "type": "content_check"},
+    {"text": "Itinerary reflects stated preferences (energy level, activity types)", "type": "qualitative"}
+  ]
+}

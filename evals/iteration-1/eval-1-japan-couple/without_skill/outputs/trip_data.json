@@ -1,0 +1,843 @@
+{
+  "trip_summary": {
+    "destination": "Japan",
+    "duration_days": 10,
+    "travel_dates": "April 20-29, 2026",
+    "travelers": 2,
+    "travel_style": "Discovery-focused, moderate energy with afternoon downtime",
+    "total_budget": "$6000-9000 (not including flights)",
+    "daily_budget": "$600-900"
+  },
+  "itinerary": {
+    "day_1": {
+      "date": "April 20, 2026",
+      "location": "Tokyo (Arrive)",
+      "accommodation": {
+        "name": "Onyado Nono Asakusa",
+        "neighborhood": "Asakusa",
+        "address": "2-16-3 Asakusa, Taito Ward, Tokyo",
+        "type": "Modern hotel with onsen facilities",
+        "price_per_night": "$180",
+        "check_in": "3:00 PM",
+        "amenities": ["Hot spring bath", "Public onsen", "Sauna", "24-hour front desk"]
+      },
+      "activities": [
+        {
+          "time": "3:00 PM - 5:00 PM",
+          "activity": "Check-in and rest at hotel, enjoy onsen bath",
+          "cost": "included in hotel",
+          "description": "Arrive at Narita or Haneda Airport, take Skyliner or Shinkansen to central Tokyo. Settle in, freshen up with hot spring bath to recover from flight fatigue."
+        },
+        {
+          "time": "5:30 PM - 7:00 PM",
+          "activity": "Walk Asakusa neighborhood",
+          "cost": "$0",
+          "description": "Stroll through Asakusa's atmospheric backstreets, discover small shops and alleys. No structured sightseeing - just wander and get your bearings."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Dinner",
+          "time": "7:30 PM",
+          "restaurant_name": "Yasubee Izakaya",
+          "cuisine": "Japanese izakaya",
+          "cost": "$25",
+          "description": "Small, welcoming izakaya on Hoppy Street. Order yakitori and local specialties. Authentic local vibe without tourist crowds."
+        }
+      ],
+      "transport": {
+        "from": "Airport to hotel",
+        "method": "Skyliner Express or Shinkansen + local train",
+        "duration": "60-90 minutes",
+        "cost": "$25-35",
+        "notes": "Purchase Skyliner Express Card for easy access from Narita, or take Shinkansen from Haneda"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$180",
+        "meals": "$25",
+        "transport": "$30",
+        "activities": "$0",
+        "total": "$235"
+      }
+    },
+    "day_2": {
+      "date": "April 21, 2026",
+      "location": "Tokyo (Asakusa & Kagurazaka)",
+      "accommodation": {
+        "name": "Onyado Nono Asakusa",
+        "price_per_night": "$180"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:30 AM",
+          "activity": "Breakfast in Asakusa",
+          "cost": "$12",
+          "restaurant": "Local coffee shop in Asakusa backstreets",
+          "description": "Discover a small local cafe, enjoy Japanese breakfast or fresh pastries."
+        },
+        {
+          "time": "10:00 AM - 12:30 PM",
+          "activity": "Sensoji Temple and Nakamise Shopping Street",
+          "cost": "$5",
+          "description": "Visit Tokyo's oldest temple (Sensoji/Asakusa Temple). Walk through the temple grounds, experience the spiritual atmosphere. Browse Nakamise shopping street carefully - seek out the small traditional shops rather than tourist traps."
+        },
+        {
+          "time": "1:00 PM - 3:30 PM",
+          "activity": "Afternoon rest and exploration of backstreets",
+          "cost": "$0",
+          "description": "Return to hotel for rest and afternoon downtime. Later, explore Asakusa Underground Street - a hidden corridor with local establishments and authentic Tokyo character."
+        },
+        {
+          "time": "4:00 PM - 6:00 PM",
+          "activity": "Travel to Kagurazaka neighborhood",
+          "cost": "$3",
+          "description": "Take local train to Kagurazaka station. Walk the charming streets of Kagurazaka with its traditional narrow lanes, art galleries, and small craft shops."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "12:45 PM",
+          "restaurant_name": "Sekine",
+          "cuisine": "Nikuman (steamed buns) and shumai",
+          "cost": "$8",
+          "description": "Historic shumai shop operating since 1954. Get fresh, juicy nikuman and shumai to eat while exploring."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Kagurazaka Izakaya (neighborhood recommendation)",
+          "cuisine": "Traditional Japanese",
+          "cost": "$35",
+          "description": "Small izakaya in Kagurazaka with local clientele. Enjoy seasonal dishes and local sake. Discovery dining - ask locals for current recommendations."
+        }
+      ],
+      "transport": {
+        "from": "Asakusa to Kagurazaka",
+        "method": "Tokyo Metro (Ginza Line)",
+        "duration": "10 minutes",
+        "cost": "$3"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$180",
+        "meals": "$55",
+        "activities": "$8",
+        "transport": "$3",
+        "total": "$246"
+      }
+    },
+    "day_3": {
+      "date": "April 22, 2026",
+      "location": "Tokyo (Harajuku, Shibuya, Shinjuku)",
+      "accommodation": {
+        "name": "Onyado Nono Asakusa",
+        "price_per_night": "$180"
+      },
+      "activities": [
+        {
+          "time": "9:00 AM - 10:00 AM",
+          "activity": "Breakfast",
+          "cost": "$12",
+          "description": "Hotel breakfast or local bakery in Asakusa area."
+        },
+        {
+          "time": "10:30 AM - 12:30 PM",
+          "activity": "Meiji Shrine and Yoyogi Park",
+          "cost": "$0",
+          "description": "Visit peaceful Meiji Shrine, one of Japan's most important Shinto shrines. Walk through the forest and surrounding Yoyogi Park. Beautiful and contemplative."
+        },
+        {
+          "time": "1:00 PM - 3:00 PM",
+          "activity": "Afternoon rest",
+          "cost": "$0",
+          "description": "Return to hotel for afternoon downtime and nap. This is your moderate energy travel - build in rest time."
+        },
+        {
+          "time": "3:30 PM - 6:30 PM",
+          "activity": "Shibuya Crossing and exploration",
+          "cost": "$0",
+          "description": "Walk through Shibuya, experience the famous crossing, explore side streets. Get lost in small alleys - this is where discovery happens. Look for small ramen shops, tiny boutiques, and local spots."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "1:00 PM",
+          "restaurant_name": "Takeshita Street Food Stalls",
+          "cuisine": "Japanese street food",
+          "cost": "$12",
+          "description": "Street food on or near Takeshita Street. Crepes, taiyaki, casual snacks while exploring."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Ramen Alley - Shinjuku",
+          "cuisine": "Tonkotsu ramen",
+          "cost": "$12",
+          "description": "Memory Lane (Omoide Yokocho) in Shinjuku - small ramen shops lining a narrow alley. Authentic, atmospheric, reasonably priced. Try the house specialty."
+        }
+      ],
+      "transport": {
+        "from": "Asakusa to Meiji Shrine area",
+        "method": "Tokyo Metro + Yamanote Line",
+        "duration": "30 minutes",
+        "cost": "$6",
+        "return": "Shibuya to Asakusa - Yamanote Line, cost $3"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$180",
+        "meals": "$36",
+        "activities": "$0",
+        "transport": "$9",
+        "total": "$225"
+      }
+    },
+    "day_4": {
+      "date": "April 23, 2026",
+      "location": "Tokyo to Kyoto",
+      "accommodation": {
+        "name": "Sowaka",
+        "neighborhood": "Gion",
+        "address": "172-2 Sueyoshi-cho, Higashiyama-ku, Kyoto",
+        "type": "Luxury modern ryokan-style hotel",
+        "price_per_night": "$220",
+        "amenities": ["Japanese cuisine restaurant", "Onsen bath", "Modern design rooms", "Tea ceremony available"],
+        "check_in": "3:00 PM"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:00 AM",
+          "activity": "Breakfast in Tokyo",
+          "cost": "$12",
+          "description": "Quick breakfast, prepare for travel day."
+        },
+        {
+          "time": "9:00 AM - 12:45 PM",
+          "activity": "Tokyo to Kyoto via Tokaido Shinkansen",
+          "cost": "$140 (for 2 people, reserved seats)",
+          "description": "Depart Asakusa via local train to Tokyo Station (10 min, $2). Board Tokaido Shinkansen (Nozomi train, most frequent). 130 minutes to Kyoto. Enjoy views of Mount Fuji on clear days. Light snack on train."
+        },
+        {
+          "time": "1:00 PM - 3:00 PM",
+          "activity": "Afternoon rest at hotel",
+          "cost": "$0",
+          "description": "Check in, rest, enjoy onsen bath to relax after train travel."
+        },
+        {
+          "time": "3:30 PM - 5:30 PM",
+          "activity": "Evening walk in Gion neighborhood",
+          "cost": "$0",
+          "description": "Explore Gion's wooden machiya houses, narrow streets, and Hanamikoji Street. Wander and discover hidden corners. This is THE neighborhood for that Trastevere-like discovery experience."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "1:30 PM",
+          "restaurant_name": "On Shinkansen train",
+          "cuisine": "Bento box",
+          "cost": "$15",
+          "description": "Purchase bento box at Tokyo Station or eat on train."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Tousuiro Gion",
+          "cuisine": "Tofu kaiseki",
+          "cost": "$55",
+          "description": "Traditional tofu cuisine in a renovated machiya. Beautiful and authentic Kyoto experience. Make reservation in advance."
+        }
+      ],
+      "transport": {
+        "from": "Tokyo to Kyoto",
+        "method": "Tokaido Shinkansen (Nozomi)",
+        "duration": "130 minutes (2 hours 10 minutes)",
+        "cost": "$140 total for 2 people",
+        "departure": "Hourly from Tokyo Station",
+        "notes": "Book in advance for better pricing. Frequent departures allow flexibility."
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$220",
+        "meals": "$82",
+        "activities": "$0",
+        "transport": "$142",
+        "total": "$444"
+      }
+    },
+    "day_5": {
+      "date": "April 24, 2026",
+      "location": "Kyoto (Temples and Neighborhoods)",
+      "accommodation": {
+        "name": "Sowaka",
+        "price_per_night": "$220"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:00 AM",
+          "activity": "Japanese breakfast at hotel",
+          "cost": "included in room (or $15 if not included)",
+          "description": "Enjoy traditional Japanese breakfast at Sowaka's restaurant."
+        },
+        {
+          "time": "10:00 AM - 12:30 PM",
+          "activity": "Fushimi Inari Shrine",
+          "cost": "$0",
+          "description": "Visit the famous shrine with thousands of red torii gates. Arrive early to avoid crowds. Walk the paths, explore the quieter trails up the mountain. This is one of Japan's most iconic sights."
+        },
+        {
+          "time": "1:00 PM - 3:00 PM",
+          "activity": "Afternoon rest and downtime",
+          "cost": "$0",
+          "description": "Return to hotel for rest and onsen bath. This is moderate energy travel - take your afternoon breaks."
+        },
+        {
+          "time": "3:30 PM - 6:00 PM",
+          "activity": "Philosopher's Path walk",
+          "cost": "$0",
+          "description": "Stroll the beautiful Philosopher's Path canal walk in Higashiyama. Cherry blossoms likely still visible in late April. Peaceful, contemplative route through temples and gardens."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "12:45 PM",
+          "restaurant_name": "Local ramen or udon shop near Fushimi Inari",
+          "cuisine": "Ramen or udon",
+          "cost": "$10",
+          "description": "Simple, local lunch near the shrine area."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Gion Tempura Endo",
+          "cuisine": "Traditional tempura",
+          "cost": "$65",
+          "description": "Prestigious tempura restaurant in a traditional ochaya building. Kyoto-style tempura with seasonal vegetables and seafood. Expect attentive, refined service."
+        }
+      ],
+      "transport": {
+        "from": "Gion to Fushimi Inari",
+        "method": "JR Nara Line from Gion-Shijo Station",
+        "duration": "5 minutes",
+        "cost": "$2",
+        "return": "Same line back, $2"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$220",
+        "meals": "$90",
+        "activities": "$0",
+        "transport": "$4",
+        "total": "$314"
+      }
+    },
+    "day_6": {
+      "date": "April 25, 2026",
+      "location": "Kyoto (Temples and Discovery)",
+      "accommodation": {
+        "name": "Sowaka",
+        "price_per_night": "$220"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:00 AM",
+          "activity": "Breakfast at hotel",
+          "cost": "included"
+        },
+        {
+          "time": "10:00 AM - 12:00 PM",
+          "activity": "Kiyomizudera Temple",
+          "cost": "$8",
+          "description": "Visit the famous wooden temple overlooking Kyoto. Arrive mid-morning for the sweet spot between early crowds and afternoon crowds. Cherry blossoms framing the temple views are spectacular."
+        },
+        {
+          "time": "12:30 PM - 3:00 PM",
+          "activity": "Afternoon rest and wandering backstreets",
+          "cost": "$0",
+          "description": "Rest at hotel. Later, explore the small streets and shops around Higashiyama and the Temple District. This is peak discovery time - get lost in small alleyways."
+        },
+        {
+          "time": "3:30 PM - 6:00 PM",
+          "activity": "Sannenzaka and Ninenzaka street exploration",
+          "cost": "$10-15",
+          "description": "Walk the charming streets with traditional shops, small restaurants, and artisan stores. Pick up small snacks and souvenirs. Look for tiny hidden restaurants and shops off the main paths."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "1:00 PM",
+          "restaurant_name": "Small cafe or noodle shop in Higashiyama",
+          "cuisine": "Japanese",
+          "cost": "$12",
+          "description": "Casual lunch while exploring. Dumplings, noodles, or light fare."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Gyoza Hohei",
+          "cuisine": "Dumplings",
+          "cost": "$20",
+          "description": "Hidden gem in the middle of Gion serving garlicky dumplings. Locals and maikos frequent this spot. Casual, delicious, authentic."
+        }
+      ],
+      "transport": {
+        "local": "Walking and local buses in Higashiyama area",
+        "cost": "$4"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$220",
+        "meals": "$44",
+        "activities": "$8",
+        "transport": "$4",
+        "total": "$276"
+      }
+    },
+    "day_7": {
+      "date": "April 26, 2026",
+      "location": "Rural Japan - Narai-juku Day Trip",
+      "accommodation": {
+        "name": "Sowaka (Kyoto)",
+        "price_per_night": "$220"
+      },
+      "activities": [
+        {
+          "time": "7:00 AM - 8:30 AM",
+          "activity": "Early breakfast and depart for Narai-juku",
+          "cost": "$0",
+          "description": "Quick breakfast, prepare for day trip."
+        },
+        {
+          "time": "8:45 AM - 12:00 PM",
+          "activity": "Train to Narai-juku",
+          "cost": "$35 (round trip for 2)",
+          "description": "Take JR Tokaido Shinkansen or regular train to Narai-juku, a beautifully preserved Edo-period post town. Arrive mid-morning, explore at leisure."
+        },
+        {
+          "time": "12:00 PM - 5:00 PM",
+          "activity": "Explore Narai-juku historic village",
+          "cost": "$0-10",
+          "description": "Walk the kilometer-long preserved main street with wooden houses dating back centuries. Explore craft shops, galleries, small museums. This is quintessential rural Japan - wander slowly, discover hidden cafes and shops. No crowds even in peak season."
+        },
+        {
+          "time": "5:30 PM - 8:00 PM",
+          "activity": "Return to Kyoto",
+          "cost": "included in round trip",
+          "description": "Train back to Kyoto, arrive early evening."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "1:00 PM",
+          "restaurant_name": "Local restaurant in Narai-juku",
+          "cuisine": "Japanese country cooking",
+          "cost": "$18",
+          "description": "Eat at a small restaurant or cafe in the village. Try local specialties."
+        },
+        {
+          "meal_type": "Early Dinner",
+          "time": "6:30 PM",
+          "restaurant_name": "Onboard train or simple restaurant in Kyoto",
+          "cuisine": "Light Japanese",
+          "cost": "$15",
+          "description": "Eat on return train or simple dinner near hotel."
+        }
+      ],
+      "transport": {
+        "from": "Kyoto to Narai-juku",
+        "method": "JR Limited Express train",
+        "duration": "90 minutes each way",
+        "cost": "$35 round trip for 2 people"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$220",
+        "meals": "$33",
+        "activities": "$0",
+        "transport": "$35",
+        "total": "$288"
+      }
+    },
+    "day_8": {
+      "date": "April 27, 2026",
+      "location": "Kyoto to Osaka",
+      "accommodation": {
+        "name": "Hotel the Flag Shinsaibashi",
+        "neighborhood": "Namba/Dotonbori area",
+        "address": "Near Shinsaibashi Station, Osaka",
+        "type": "Boutique hotel",
+        "price_per_night": "$165",
+        "amenities": ["Modern design", "Quiet concrete structure", "Central location", "Stylish rooms"],
+        "check_in": "3:00 PM"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:00 AM",
+          "activity": "Breakfast at hotel",
+          "cost": "included"
+        },
+        {
+          "time": "9:00 AM - 12:30 PM",
+          "activity": "Kyoto to Osaka via Shinkansen",
+          "cost": "$28 (for 2 people)",
+          "description": "Take Tokaido Shinkansen from Kyoto to Shin-Osaka Station. Only 12 minutes! Easy transfer to hotel area."
+        },
+        {
+          "time": "1:00 PM - 3:00 PM",
+          "activity": "Check-in and rest at hotel",
+          "cost": "$0"
+        },
+        {
+          "time": "3:30 PM - 6:30 PM",
+          "activity": "Dotonbori and street food discovery",
+          "cost": "$20-30",
+          "description": "Walk through the vibrant Dotonbori entertainment district. Experience the neon signs, crowds, energy of Osaka's most famous area. Explore food stalls and street vendors. This is peak sensory discovery."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "1:00 PM",
+          "restaurant_name": "Osaka street food",
+          "cuisine": "Takoyaki, okonomiyaki",
+          "cost": "$12",
+          "description": "Street food along the way or at first establishment. Takoyaki stands are everywhere."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Takoyaki Umaiya",
+          "cuisine": "Takoyaki (octopus balls)",
+          "cost": "$15",
+          "description": "Known for crispy exterior and creamy octopus filling. Popular with locals and tourists - expect a line, but worth it."
+        }
+      ],
+      "transport": {
+        "from": "Kyoto to Osaka",
+        "method": "Tokaido Shinkansen",
+        "duration": "12 minutes",
+        "cost": "$28 total for 2 people",
+        "from_station": "Kyoto Station to Shin-Osaka Station"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$165",
+        "meals": "$39",
+        "activities": "$25",
+        "transport": "$28",
+        "total": "$257"
+      }
+    },
+    "day_9": {
+      "date": "April 28, 2026",
+      "location": "Osaka (Food and Discovery)",
+      "accommodation": {
+        "name": "Hotel the Flag Shinsaibashi",
+        "price_per_night": "$165"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 9:00 AM",
+          "activity": "Breakfast",
+          "cost": "$10",
+          "description": "Casual breakfast at nearby cafe."
+        },
+        {
+          "time": "10:00 AM - 12:00 PM",
+          "activity": "Kuromon Ichiba Market",
+          "cost": "$20",
+          "description": "Visit Osaka's famous food market. Walk through 600 meters of stalls with fresh seafood, produce, and prepared street foods. Known as 'Osaka's Kitchen.' Sample local specialties, try street food vendors inside the market."
+        },
+        {
+          "time": "1:00 PM - 3:00 PM",
+          "activity": "Afternoon rest",
+          "cost": "$0",
+          "description": "Return to hotel for rest and relaxation."
+        },
+        {
+          "time": "3:30 PM - 6:00 PM",
+          "activity": "Tenma neighborhood exploration",
+          "cost": "$0-10",
+          "description": "Explore Tenma, where Osakans go after work. Over 1,000 bars and restaurants in a few blocks. Get lost in the back alleys. This is casual, authentic, discovery-focused eating and drinking."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Lunch",
+          "time": "12:30 PM",
+          "restaurant_name": "Kuromon Ichiba Market vendors",
+          "cuisine": "Fresh seafood, street food",
+          "cost": "$18",
+          "description": "Eat at the market. Fresh sashimi, grilled items, local specialties."
+        },
+        {
+          "meal_type": "Dinner",
+          "time": "7:00 PM",
+          "restaurant_name": "Local izakaya in Tenma",
+          "cuisine": "Kushikatsu (fried skewers) or okonomiyaki",
+          "cost": "$25",
+          "description": "Small izakaya in Tenma neighborhood. Try kushikatsu (deep-fried meat and vegetable skewers) or okonomiyaki. Ask locals for recommendations."
+        }
+      ],
+      "transport": {
+        "local": "Walking and local trains in Osaka",
+        "cost": "$4"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$165",
+        "meals": "$53",
+        "activities": "$20",
+        "transport": "$4",
+        "total": "$242"
+      }
+    },
+    "day_10": {
+      "date": "April 29, 2026",
+      "location": "Osaka (Depart)",
+      "accommodation": {
+        "name": "Hotel the Flag Shinsaibashi",
+        "checkout": "11:00 AM"
+      },
+      "activities": [
+        {
+          "time": "8:00 AM - 10:00 AM",
+          "activity": "Breakfast and final exploration",
+          "cost": "$12",
+          "description": "Last breakfast in Osaka. Final walk through neighborhood if time permits."
+        },
+        {
+          "time": "10:00 AM - 12:00 PM",
+          "activity": "Check out and travel to airport",
+          "cost": "$0",
+          "description": "Check out of hotel. Transfer to Kansai International Airport (KIX) or Osaka International Airport (ITM)."
+        },
+        {
+          "time": "12:00 PM onwards",
+          "activity": "Depart Japan",
+          "cost": "$30",
+          "description": "Airport transfer and departure. Plan international flight."
+        }
+      ],
+      "meals": [
+        {
+          "meal_type": "Breakfast",
+          "time": "8:00 AM",
+          "restaurant_name": "Local cafe",
+          "cuisine": "Japanese or Western",
+          "cost": "$12",
+          "description": "Final meal in Japan."
+        }
+      ],
+      "transport": {
+        "from": "Osaka to Airport",
+        "method": "Haruka Express or local transfer",
+        "cost": "$30",
+        "duration": "75-90 minutes to KIX"
+      },
+      "daily_cost_breakdown": {
+        "accommodation": "$165",
+        "meals": "$12",
+        "activities": "$0",
+        "transport": "$30",
+        "total": "$207"
+      }
+    }
+  },
+  "budget_summary": {
+    "accommodations": {
+      "tokyo_asakusa_3_nights": {
+        "hotel": "Onyado Nono Asakusa",
+        "nightly_rate": "$180",
+        "nights": 3,
+        "subtotal": "$540"
+      },
+      "kyoto_gion_3_nights": {
+        "hotel": "Sowaka",
+        "nightly_rate": "$220",
+        "nights": 3,
+        "subtotal": "$660"
+      },
+      "osaka_shinsaibashi_2_nights": {
+        "hotel": "Hotel the Flag Shinsaibashi",
+        "nightly_rate": "$165",
+        "nights": 2,
+        "subtotal": "$330"
+      },
+      "accommodation_total": "$1530"
+    },
+    "meals": {
+      "estimated_daily_average": "$45-60 per person per day",
+      "10_days_estimated": "$450-600 per person",
+      "total_for_2_people": "$900-1200"
+    },
+    "transportation": {
+      "tokyo_local_trains": "$30",
+      "tokyo_to_kyoto_shinkansen": "$140",
+      "kyoto_local_transport": "$8",
+      "kyoto_narai_juku_day_trip": "$35",
+      "kyoto_to_osaka_shinkansen": "$28",
+      "osaka_local_transport": "$8",
+      "airport_transfers": "$65",
+      "transportation_total": "$314"
+    },
+    "activities_and_attractions": {
+      "temple_entries_and_activities": "$31",
+      "food_experiences": "$0",
+      "activities_total": "$31"
+    },
+    "total_budget_breakdown": {
+      "accommodations": "$1530",
+      "meals": "$1050",
+      "transportation": "$314",
+      "activities": "$31",
+      "contingency_10_percent": "$193",
+      "total_estimated": "$3118"
+    },
+    "budget_note": "This represents roughly 50% of your $6,000-9,000 budget. Remaining budget available for: shopping, spa treatments, upscale meal splurges, museum visits, additional activities, or contingency. Comfortable cushion for flexibility and spontaneous discovery."
+  },
+  "packing_list": {
+    "clothing": [
+      "Lightweight layers (sweaters/cardigans for cool mornings and evenings)",
+      "2-3 pairs comfortable walking pants/jeans",
+      "4-5 casual shirts or blouses",
+      "1 dressier outfit for nice restaurants",
+      "7 pairs underwear and socks (mix weights)",
+      "Comfortable walking shoes (break in before trip!)",
+      "Slip-on shoes (for temple and onsen visits)",
+      "Light rain jacket",
+      "Sunhat or baseball cap",
+      "Lightweight scarf"
+    ],
+    "toiletries": [
+      "Sunscreen (SPF 30+)",
+      "Moisturizer and lip balm",
+      "Toothbrush and toothpaste",
+      "Deodorant",
+      "Hair brush/comb",
+      "Basic medications (pain reliever, antacid, allergy meds)",
+      "Personal feminine hygiene products if needed (harder to find in Japan)",
+      "Any prescription medications (in original bottles with name)",
+      "Contact lens supplies or glasses"
+    ],
+    "tech_and_documents": [
+      "Passport (valid 6 months beyond travel)",
+      "Travel insurance documents",
+      "Flight confirmation and hotel confirmations (print or digital)",
+      "Credit cards and backup card",
+      "Cash (bring some USD to exchange at airport)",
+      "Phone charger and international adapter",
+      "Power bank",
+      "Camera or phone with good camera"
+    ],
+    "japan_specific": [
+      "IC card wallet or small pouch for coins (lots of coins in Japan!)",
+      "Pocket WiFi rental or SIM card",
+      "Pocket translation guide or download translation app",
+      "Japan rail pass information if planning to purchase",
+      "Hotel addresses written in Japanese characters (copy from booking)"
+    ],
+    "optional_but_recommended": [
+      "Small daypack for daily exploring",
+      "Compression packing cubes",
+      "Quick-dry travel towel",
+      "Lightweight sleepwear",
+      "Reusable water bottle",
+      "Small notebook and pen (local etiquette, meal notes)"
+    ]
+  },
+  "booking_checklist": {
+    "advance_bookings_6_months_before": [
+      "Book international flights (2-3 months minimum for good rates)",
+      "Book all hotels - April is cherry blossom season, high demand",
+      "Reserve seats on Shinkansen trains (can be done 1 month prior)"
+    ],
+    "3_months_before": [
+      "Confirm all hotel reservations",
+      "Double-check passport expiration",
+      "Purchase travel insurance",
+      "Make dinner reservations for upscale restaurants (some book 3 months ahead)"
+    ],
+    "1_month_before": [
+      "Book Shinkansen train tickets (can purchase up to 1 month in advance)",
+      "Reserve Narai-juku day trip transportation",
+      "Arrange airport transfers or purchase IC cards",
+      "Get travel adapter and power bank if needed",
+      "Download offline maps and translation apps"
+    ],
+    "2_weeks_before": [
+      "Notify bank and credit card companies of travel dates",
+      "Check weather forecast (helps finalize packing)",
+      "Download digital copies of all confirmations",
+      "Arrange any restaurant reservations not yet made",
+      "Break in walking shoes!"
+    ],
+    "1_week_before": [
+      "Pack suitcase and do test walk with backpack",
+      "Reconfirm all hotel check-in details",
+      "Arrange Pocket WiFi rental or purchase SIM card",
+      "Take screenshots of all confirmations",
+      "Check flight details one last time"
+    ]
+  },
+  "traveler_tips": {
+    "discovery_focused_travel": [
+      "Get lost intentionally - some of your best meals and experiences will come from wandering side streets",
+      "Ask locals for recommendations - even with language barrier, people are helpful",
+      "Eat where locals eat - look for shops with lines of Japanese people, not English signs",
+      "Explore backstreets - main tourist areas are good but the magic is in narrow alleys",
+      "Visit temples early morning (7-8am) to avoid crowds"
+    ],
+    "moderate_energy_travel": [
+      "Plan major activities for morning (9am-1pm) when you're fresh",
+      "Build 2-3 hour afternoon rest blocks into each day",
+      "Start dinner reservations at 6:30-7pm to avoid late night",
+      "Choose hotels with onsen/bath facilities for restorative downtime",
+      "Walking 15K+ steps is fine - just need rest breaks in afternoon"
+    ],
+    "food_recommendations": [
+      "Street food is safe and delicious - don't be afraid",
+      "Convenience stores (7-11, Lawson) have excellent prepared food",
+      "Izakayas are perfect for discovery dining - order 2-3 small dishes to share",
+      "Learn to say 'omakase' (chef's choice) - leads to discoveries",
+      "Budget restaurants and street stalls often have best flavors"
+    ],
+    "transportation": [
+      "Get IC card (Suica/Pasmo) at airport - works on all trains/buses",
+      "Shinkansen is smooth, comfortable - enjoy the ride",
+      "Local trains are efficient and well-signed (English available)",
+      "Taxis are expensive - use trains and walking",
+      "Download Google Maps offline version for navigation"
+    ],
+    "practical_japan_tips": [
+      "Slippers: Remove shoes in onsen, ryokan, and some restaurants",
+      "Coins: Japan uses lots of cash - get coins from ATM",
+      "Quietness: Trains and public spaces are quiet - respect this",
+      "Phones: WiFi calling may not work - test Pocket WiFi or SIM",
+      "Bathrooms: Squat toilets still common - some places have both types",
+      "Tipping: Not customary and often refused - don't tip"
+    ]
+  },
+  "research_sources": {
+    "neighborhood_information": [
+      "https://www.tripadvisor.com/Attractions-g298184-Activities-c47-t34-Tokyo_Tokyo_Prefecture_Kanto.html",
+      "https://www.lonelyplanet.com/articles/best-neighborhoods-in-tokyo",
+      "https://www.japan-experience.com/preparer-voyage/savoir/voyager-au-japon/villages-japonais-visite"
+    ],
+    "weather_and_season_info": [
+      "https://www.umetravel.com/japan-weather/weather-in-april.html",
+      "https://www.japanhighlights.com/japan/kyoto/april-weather"
+    ],
+    "transportation": [
+      "https://www.japan-bullettrain.com/",
+      "https://global.jr-central.co.jp/en/onlinebooking/"
+    ],
+    "hotels": [
+      "https://www.tripadvisor.com/Hotels-g14134311-Asakusa_Taito_Tokyo_Tokyo_Prefecture_Kanto-Hotels.html",
+      "https://theshinmonzen.com/",
+      "https://sowaka.com/eng/"
+    ],
+    "food_guides": [
+      "https://www.tokyozebra.com/blog/asakusastreetfood",
+      "https://www.magical-trip.com/media/osakas-best-street-food-guide-2024-enjoy-amazing-osaka-gourmet/",
+      "https://tabelog.com/en/kyoto/A2601/A260301/"
+    ]
+  }
+}

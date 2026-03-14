@@ -1,0 +1,606 @@
+{
+  "trip_info": {
+    "destination": "Amalfi Coast & Rome",
+    "duration": "7 days",
+    "dates": "September 2026",
+    "group_size": 4,
+    "group_profile": "Late 20s friends, relaxed energy, slow mornings, long lunches, evenings out",
+    "total_budget": "$10,000 - $14,000 (4 people)",
+    "budget_per_person": "$2,500 - $3,500",
+    "priorities": [
+      "Food",
+      "Beach",
+      "Nightlife",
+      "City exploration"
+    ]
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "September 1, 2026",
+      "location": "Positano, Amalfi Coast",
+      "theme": "Arrival & Beach Introduction",
+      "accommodation": {
+        "name": "I Tesori del Mare (or similar Airbnb)",
+        "location": "Montepertuso village, above Positano",
+        "type": "Entire apartment",
+        "capacity": "4 guests",
+        "amenities": [
+          "1 bedroom",
+          "Living area",
+          "Fully equipped kitchen",
+          "Dishwasher",
+          "In-unit laundry",
+          "Private garden",
+          "Superhost",
+          "164 feet from bus stop, grocery, restaurants"
+        ],
+        "estimated_cost_per_night": 250,
+        "total_accommodation_cost": 1000,
+        "booking_tip": "Book in advance for September"
+      },
+      "activities": [
+        {
+          "time": "14:00-16:00",
+          "name": "Arrival & Check-in",
+          "description": "Arrive at Naples Airport, rent car or take bus/train to Positano area",
+          "cost": 0,
+          "notes": "Best to arrive by midday for early check-in"
+        },
+        {
+          "time": "17:00-19:00",
+          "name": "Marina Grande Beach Exploration",
+          "description": "Visit the main beach in Positano, stunning colorful buildings and sea views",
+          "cost": 0,
+          "notes": "Relax, sunset viewing, perfect for jet lag recovery"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Dinner",
+          "time": "20:00",
+          "restaurant": "Al Cancelletto",
+          "location": "Amalfi",
+          "cuisine": "Italian, seafood",
+          "estimated_cost_per_person": 35,
+          "description": "Small, cozy restaurant with fresh local ingredients and handmade pasta"
+        }
+      ],
+      "transport": {
+        "type": "Rental car or public transport",
+        "cost_details": "Rental car ~€40/day per group (negotiate); Train/bus from Naples €8-15 per person",
+        "notes": "Car recommended for flexibility on Amalfi Coast"
+      },
+      "daily_budget_per_person": 58.75
+    },
+    {
+      "day": 2,
+      "date": "September 2, 2026",
+      "location": "Positano, Amalfi Coast",
+      "theme": "Beach & Leisure Day",
+      "accommodation": {
+        "name": "I Tesori del Mare",
+        "cost": 250
+      },
+      "activities": [
+        {
+          "time": "09:00-11:00",
+          "name": "Slow Morning & Coffee",
+          "description": "Sleep in, enjoy coffee at local café, prepare picnic supplies",
+          "cost": 15,
+          "notes": "Local bakery for pastries and coffee"
+        },
+        {
+          "time": "12:00-18:00",
+          "name": "Fornillo Beach Full Day",
+          "description": "Quieter beach alternative with stunning views, calm waters, perfect for swimming",
+          "cost": 0,
+          "notes": "Bring picnic supplies, beach towel, sunscreen"
+        },
+        {
+          "time": "18:30-19:30",
+          "name": "Pre-dinner Aperitivo",
+          "description": "Local beach bar with sunset views and cocktails",
+          "cost": 20,
+          "notes": "Relax and enjoy local drinks"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "09:00",
+          "restaurant": "Local café in Positano",
+          "cuisine": "Italian pastries, coffee",
+          "estimated_cost_per_person": 7,
+          "description": "Cornetto and cappuccino"
+        },
+        {
+          "meal": "Lunch",
+          "time": "13:00",
+          "restaurant": "Picnic at Fornillo Beach",
+          "cuisine": "Market groceries",
+          "estimated_cost_per_person": 12,
+          "description": "Fresh fruits, cheese, bread, cured meats from local market"
+        },
+        {
+          "meal": "Dinner",
+          "time": "20:30",
+          "restaurant": "La Taverna di Masaniello",
+          "location": "Amalfi",
+          "cuisine": "Seafood, Italian",
+          "estimated_cost_per_person": 45,
+          "description": "Famous seafood platter with ocean views"
+        }
+      ],
+      "transport": {
+        "type": "SITA bus or rental car",
+        "cost_details": "Bus €1.30 per ride; Car already rented",
+        "notes": "Scenic coastal drive or local bus"
+      },
+      "daily_budget_per_person": 99
+    },
+    {
+      "day": 3,
+      "date": "September 3, 2026",
+      "location": "Ravello & Amalfi",
+      "theme": "Hilltop Views & Local Culture",
+      "accommodation": {
+        "name": "I Tesori del Mare",
+        "cost": 250
+      },
+      "activities": [
+        {
+          "time": "09:00-11:00",
+          "name": "Leisurely Breakfast & Preparation",
+          "description": "Enjoy apartment kitchen breakfast, minimal effort morning",
+          "cost": 10,
+          "notes": "Shop groceries day before"
+        },
+        {
+          "time": "11:00-15:00",
+          "name": "Ravello Exploration",
+          "description": "Drive up scenic mountain road to Ravello. Walk through charming village, explore Villa Rufolo gardens, enjoy breathtaking coastal views",
+          "cost": 8,
+          "notes": "Villa entry ~€8 per person optional; moderate walking, beautiful vistas"
+        },
+        {
+          "time": "15:30-17:00",
+          "name": "Amalfi Town Stroll",
+          "description": "Walk through Amalfi's main piazza, historic cathedral, visit local artisan shops",
+          "cost": 5,
+          "notes": "Easy walking, very picturesque"
+        },
+        {
+          "time": "17:30-19:00",
+          "name": "Market Exploration & Gelato",
+          "description": "Browse fresh market in Scala for dinner ingredients, try local gelato",
+          "cost": 12,
+          "notes": "Grocery shopping for dinner prep"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "09:00",
+          "restaurant": "Apartment kitchen",
+          "cuisine": "Self-prepared",
+          "estimated_cost_per_person": 5,
+          "description": "Yogurt, fruit, bread from market"
+        },
+        {
+          "meal": "Lunch",
+          "time": "13:00",
+          "restaurant": "Small café in Ravello",
+          "cuisine": "Italian",
+          "estimated_cost_per_person": 20,
+          "description": "Casual local spot, pasta or panini"
+        },
+        {
+          "meal": "Dinner",
+          "time": "20:00",
+          "restaurant": "Apartment - prepared meal from market ingredients",
+          "cuisine": "Italian",
+          "estimated_cost_per_person": 15,
+          "description": "Group cooking night with fresh Amalfi ingredients"
+        }
+      ],
+      "transport": {
+        "type": "Rental car",
+        "cost_details": "Car already rented",
+        "notes": "Scenic mountain drive, breathtaking views"
+      },
+      "daily_budget_per_person": 75
+    },
+    {
+      "day": 4,
+      "date": "September 4, 2026",
+      "location": "Amalfi Coast",
+      "theme": "Beach Relaxation & Local Dining",
+      "accommodation": {
+        "name": "I Tesori del Mare",
+        "cost": 250
+      },
+      "activities": [
+        {
+          "time": "08:00-10:00",
+          "name": "Slow Breakfast & Beach Prep",
+          "description": "Leisurely morning at apartment, prepare for beach day",
+          "cost": 8,
+          "notes": "Coffee, pastries, relaxation"
+        },
+        {
+          "time": "10:30-17:00",
+          "name": "Lido di Ravello Beach Day",
+          "description": "Pebble beach with clear waters, tranquil ambiance, stunning coastal views. Perfect for swimming and sunbathing",
+          "cost": 0,
+          "notes": "Bring picnic lunch, beach essentials"
+        },
+        {
+          "time": "18:00-19:30",
+          "name": "Sunset Walk & Gelato",
+          "description": "Coastal walk with sunset views, stop for gelato",
+          "cost": 8,
+          "notes": "Romantic, relaxing evening stroll"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "08:00",
+          "restaurant": "Apartment kitchen",
+          "cuisine": "Self-prepared",
+          "estimated_cost_per_person": 6,
+          "description": "Fresh fruit, yogurt, coffee"
+        },
+        {
+          "meal": "Lunch",
+          "time": "13:00",
+          "restaurant": "Beach picnic",
+          "cuisine": "Local ingredients",
+          "estimated_cost_per_person": 14,
+          "description": "Bread, cheese, fresh vegetables, cold pasta from market"
+        },
+        {
+          "meal": "Dinner",
+          "time": "20:30",
+          "restaurant": "Taverna Buonvicino",
+          "location": "Amalfi",
+          "cuisine": "Seafood, Italian",
+          "estimated_cost_per_person": 48,
+          "description": "Authentic seafood restaurant with local specialties"
+        }
+      ],
+      "transport": {
+        "type": "Rental car or bus",
+        "cost_details": "Car already rented",
+        "notes": "Short drive to beach"
+      },
+      "daily_budget_per_person": 84
+    },
+    {
+      "day": 5,
+      "date": "September 5, 2026",
+      "location": "Rome",
+      "theme": "Travel Day to Rome",
+      "accommodation": {
+        "name": "Airbnb in Trastevere or San Lorenzo",
+        "type": "Shared apartment or multiple rooms",
+        "location": "Trastevere or University area (San Lorenzo)",
+        "capacity": "4 guests",
+        "amenities": [
+          "Central location",
+          "Kitchen facilities",
+          "Comfortable beds",
+          "Walking distance to nightlife",
+          "Local vibe"
+        ],
+        "estimated_cost_per_night": 280,
+        "total_accommodation_cost": 840,
+        "booking_tip": "Trastevere ideal for young travelers, close to everything by foot or tram"
+      },
+      "activities": [
+        {
+          "time": "09:00-11:00",
+          "name": "Check-out & Travel Preparation",
+          "description": "Pack up from Amalfi accommodation, prepare for journey to Rome",
+          "cost": 0,
+          "notes": "Early start recommended"
+        },
+        {
+          "time": "11:30-14:30",
+          "name": "Travel to Rome",
+          "description": "Take train from Vietri sul Mare to Napoli Piazza Garibaldi, then Frecciarossa high-speed train to Rome",
+          "cost": 60,
+          "notes": "Total journey ~2.5-3 hours. Scenic route, book tickets in advance"
+        },
+        {
+          "time": "15:00-17:00",
+          "name": "Check-in & Neighborhood Exploration",
+          "description": "Arrive in Rome, settle into Airbnb, explore immediate Trastevere neighborhood",
+          "cost": 0,
+          "notes": "Walk cobbled streets, discover local spots"
+        },
+        {
+          "time": "17:30-19:30",
+          "name": "Initial Sightseeing Walk",
+          "description": "Easy walk through Trastevere, visit Piazza Trilussa, discover flower-filled balconies, local bars",
+          "cost": 0,
+          "notes": "Leisurely pace, no entrance fees"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "08:00",
+          "restaurant": "Apartment kitchen",
+          "cuisine": "Quick bite",
+          "estimated_cost_per_person": 5,
+          "description": "Light breakfast before traveling"
+        },
+        {
+          "meal": "Lunch",
+          "time": "13:00",
+          "restaurant": "Train station or café",
+          "cuisine": "Italian",
+          "estimated_cost_per_person": 15,
+          "description": "Quick meal during journey"
+        },
+        {
+          "meal": "Dinner",
+          "time": "20:00",
+          "restaurant": "Dar Poeta or local pizzeria",
+          "location": "Trastevere",
+          "cuisine": "Pizza, Italian",
+          "estimated_cost_per_person": 22,
+          "description": "Welcome to Rome! Famous Roman pizzeria with relaxed atmosphere"
+        }
+      ],
+      "transport": {
+        "type": "Train (primary), rental car return",
+        "cost_details": "Train tickets €20-30 per person (high-speed); Return car rental ~€20 per person if splitting cost",
+        "notes": "Return rental car at Naples airport or station. Train recommended for ease"
+      },
+      "daily_budget_per_person": 122
+    },
+    {
+      "day": 6,
+      "date": "September 6, 2026",
+      "location": "Rome",
+      "theme": "Archaeological Exploration & Nightlife",
+      "accommodation": {
+        "name": "Airbnb in Trastevere",
+        "cost": 280
+      },
+      "activities": [
+        {
+          "time": "09:00-11:00",
+          "name": "Slow Roman Breakfast",
+          "description": "Cappuccino and cornetto at neighborhood café, plan the day",
+          "cost": 12,
+          "notes": "Take time, enjoy local café culture"
+        },
+        {
+          "time": "11:30-15:00",
+          "name": "Archaeological Walking Tour",
+          "description": "Guided 3-hour leisurely walking tour covering Colosseum, Roman Forum, Palatine Hill. Focus on most iconic sites without intense hiking. Small group for personalized experience",
+          "cost": 45,
+          "notes": "Book Context Travel or similar (6-10 people max). Moderate walking, many rest stops"
+        },
+        {
+          "time": "15:30-17:30",
+          "name": "Gelato & Afternoon Siesta",
+          "description": "Treat yourself to gelato, relax at Airbnb or café",
+          "cost": 10,
+          "notes": "Beat the heat, recharge for evening"
+        },
+        {
+          "time": "20:00-23:00",
+          "name": "Trastevere Nightlife",
+          "description": "Start evening at Piazza Trilussa, cocktails at Freni e Frizioni. Explore Campo de' Fiori energy",
+          "cost": 35,
+          "notes": "Mix of locals and travelers, great vibe for groups"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "09:00",
+          "restaurant": "Local café",
+          "cuisine": "Italian",
+          "estimated_cost_per_person": 8,
+          "description": "Cappuccino, cornetto"
+        },
+        {
+          "meal": "Lunch",
+          "time": "15:45",
+          "restaurant": "Street food - Mordi e Vai or pizza slice",
+          "location": "Testaccio Market area",
+          "cuisine": "Italian street food",
+          "estimated_cost_per_person": 12,
+          "description": "Famous brisket sandwich or pizza bianca"
+        },
+        {
+          "meal": "Dinner",
+          "time": "20:30",
+          "restaurant": "Da Enzo al 29",
+          "location": "Trastevere",
+          "cuisine": "Roman, pasta, cacio e pepe",
+          "estimated_cost_per_person": 28,
+          "description": "Cozy trattoria with authentic Roman pasta in traditional atmosphere"
+        }
+      ],
+      "transport": {
+        "type": "Walking + Metro/Tram",
+        "cost_details": "Day pass €7 per person; Mostly walkable in Trastevere",
+        "notes": "Easy city navigation, tram connects to major sites"
+      },
+      "daily_budget_per_person": 150
+    },
+    {
+      "day": 7,
+      "date": "September 7, 2026",
+      "location": "Rome",
+      "theme": "Final Exploration & Departure",
+      "accommodation": {
+        "name": "Airbnb in Trastevere - Check-out",
+        "cost": 0
+      },
+      "activities": [
+        {
+          "time": "08:00-10:00",
+          "name": "Final Roman Breakfast",
+          "description": "Leisurely morning coffee, pastry, say goodbye to neighborhood",
+          "cost": 10,
+          "notes": "Enjoy last morning in Rome"
+        },
+        {
+          "time": "10:30-12:30",
+          "name": "Last Minute Shopping & Souvenir Hunting",
+          "description": "Browse local artisan shops, pick up gifts, lemon products from Amalfi",
+          "cost": 30,
+          "notes": "Support local artisans"
+        },
+        {
+          "time": "12:00-13:00",
+          "name": "Check-out from Airbnb",
+          "description": "Pack and prepare for departure",
+          "cost": 0,
+          "notes": "Store luggage at airport or Airbnb if evening flight"
+        },
+        {
+          "time": "13:00-15:00",
+          "name": "Final Lunch in Rome",
+          "description": "Relaxed lunch at favorite spot, Pinsere pizza or Pastificio Guerra pasta",
+          "cost": 18,
+          "notes": "Budget option, delicious local food"
+        }
+      ],
+      "meals": [
+        {
+          "meal": "Breakfast",
+          "time": "08:00",
+          "restaurant": "Neighborhood café",
+          "cuisine": "Italian",
+          "estimated_cost_per_person": 8,
+          "description": "Final cappuccino and cornetto"
+        },
+        {
+          "meal": "Lunch",
+          "time": "13:00",
+          "restaurant": "Pinsere or Pastificio Guerra",
+          "location": "Rome",
+          "cuisine": "Pizza or pasta",
+          "estimated_cost_per_person": 15,
+          "description": "Budget-friendly, high-quality Roman food"
+        },
+        {
+          "meal": "Dinner",
+          "time": "At airport or evening flight",
+          "restaurant": "Airport café or flight",
+          "cuisine": "Light snack",
+          "estimated_cost_per_person": 12,
+          "description": "Light dinner before departure"
+        }
+      ],
+      "transport": {
+        "type": "Metro to airport or train station",
+        "cost_details": "Metro €1.50 per ride; Shuttle buses €6-8 available",
+        "notes": "Allow 1+ hour for airport travel"
+      },
+      "daily_budget_per_person": 83
+    }
+  ],
+  "budget_summary": {
+    "accommodation": {
+      "amalfi_coast_4_nights": 1000,
+      "rome_2_nights": 560,
+      "total_accommodation": 1560,
+      "per_person": 390
+    },
+    "activities_and_experiences": {
+      "archaeological_tour_rome": 45,
+      "beach_access_and_activities": 50,
+      "site_visits_optional": 20,
+      "nightlife_and_bars": 35,
+      "total_activities": 150,
+      "per_person": 37.50
+    },
+    "food_and_dining": {
+      "estimated_daily_average": 95,
+      "total_7_days": 665,
+      "per_person": 166.25,
+      "breakdown": {
+        "breakfast_avg": 8,
+        "lunch_avg": 20,
+        "dinner_avg": 42,
+        "snacks_and_gelato": 10
+      }
+    },
+    "transportation": {
+      "rental_car_4_days_amalfi": 160,
+      "train_rome": 60,
+      "local_transport_rome": 20,
+      "return_rental_car": 25,
+      "total_transport": 265,
+      "per_person": 66.25
+    },
+    "miscellaneous": {
+      "souvenirs_and_shopping": 60,
+      "tips_and_contingency": 80,
+      "total_misc": 140,
+      "per_person": 35
+    },
+    "total_budget_4_people": 2580,
+    "total_budget_per_person": 645,
+    "note": "This is a conservative estimate for ground costs only. Actual costs may vary based on specific Airbnb choices, dining preferences, and activity selections. Total falls well within $2,500-3,500 per person budget."
+  },
+  "practical_tips": {
+    "booking_recommendations": [
+      "Book Airbnbs 2-3 months in advance for better pricing",
+      "Trenitalia tickets: book online for discounts",
+      "Restaurant reservations: call ahead for dinner, especially for sunset views",
+      "Activity tours: book Context Travel or Walks of Italy for quality experiences"
+    ],
+    "money_saving_tips": [
+      "Shop at local markets for grocery picnics",
+      "Use public transit instead of taxis",
+      "Free attractions: Piazza Trilussa, Marina Grande Beach, Trastevere walking",
+      "Aperitivo hour has discounted drinks (5pm-8pm)",
+      "Eat standing at bars for cheaper prices than sitting"
+    ],
+    "packing_essentials": [
+      "Sunscreen and sunglasses",
+      "Comfortable walking shoes",
+      "Beach towel and swimsuit",
+      "Light layers (September evenings can be cool)",
+      "Casual dinner outfit for nice restaurants",
+      "Power adapters for Italy"
+    ],
+    "september_specific": [
+      "Weather: 68-82°F, warm but not intense summer heat",
+      "Crowds: Fewer than summer months, more than spring",
+      "Sea temperature: Perfect for swimming",
+      "Notte Bianca festival: Museums and galleries open late some nights",
+      "Sunset times: Around 7pm early September"
+    ],
+    "energy_level_alignment": [
+      "All activities allow for slow mornings",
+      "Long lunches built into each day",
+      "No full-day hiking or intense sightseeing",
+      "Plenty of downtime at beaches",
+      "Evenings out in established nightlife areas",
+      "Mix of structured activities (tours) and free time (walking, beach)"
+    ]
+  },
+  "sources": [
+    "Amalfi Coast September weather: Royal Caribbean, Positano.com",
+    "Beach recommendations: Where to Go In, Get My Boat, The Tour Guy",
+    "Airbnb information: Airbnb.com, Lauren Belzer travel blog, The Broke Backpacker",
+    "Restaurant recommendations: The Passport Couple, Positano.com, Tripadvisor",
+    "Rome nightlife: Rome Travel Logues, Voyage Global, Timeout Rome, Trinity Rome",
+    "Transportation: Trainline, Rome2rio, Walks of Italy",
+    "Rome accommodation: Timeout, The Broke Backpacker, Mel365",
+    "Walking tours: Context Travel, Walks of Italy, Rome Toolkit",
+    "Budget dining: Katie Parla, Chef Denise, Luggage and Life"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "eval_id": 2,
+  "eval_name": "italy-friends-7day",
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Produced a trip_data.json with complete itinerary data",
+      "passed": true,
+      "evidence": "Found: italy_trip_plan.json"
+    },
+    {
+      "text": "Produced a .docx itinerary document",
+      "passed": true,
+      "evidence": "Found: italy_trip_plan.docx"
+    },
+    {
+      "text": "Every day has accommodation details with hotel/Airbnb name and price",
+      "passed": true,
+      "evidence": "7/7 days have accommodation"
+    },
+    {
+      "text": "Every day has 2+ activities with specific times",
+      "passed": true,
+      "evidence": "7/7 days have 2+ activities"
+    },
+    {
+      "text": "Every day has meal recommendations with restaurant names",
+      "passed": true,
+      "evidence": "7/7 days have meal recs"
+    },
+    {
+      "text": "Inter-city transport includes specific options with times and costs",
+      "passed": false,
+      "evidence": "0 days have transport details"
+    },
+    {
+      "text": "Includes a packing list",
+      "passed": false,
+      "evidence": "0 packing items found"
+    },
+    {
+      "text": "Includes a booking checklist with priorities",
+      "passed": false,
+      "evidence": "0 booking items found"
+    },
+    {
+      "text": "Includes a budget summary with category breakdown",
+      "passed": false,
+      "evidence": "Grand total: 0"
+    },
+    {
+      "text": "Budget estimate falls within stated budget range",
+      "passed": false,
+      "evidence": "Total 0 vs max budget inf"
+    },
+    {
+      "text": "Itinerary reflects stated preferences (energy level, activity types)",
+      "passed": true,
+      "evidence": "Qualitative \u2014 needs human review"
+    }
+  ],
+  "pass_rate": 0.5454545454545454
+}

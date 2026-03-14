@@ -1,0 +1,63 @@
+{
+  "eval_id": 3,
+  "eval_name": "nyc-solo-4day",
+  "run_type": "without_skill",
+  "expectations": [
+    {
+      "text": "Produced a trip_data.json with complete itinerary data",
+      "passed": true,
+      "evidence": "Found: NYC_4Day_Trip_Plan.json"
+    },
+    {
+      "text": "Produced a .docx itinerary document",
+      "passed": true,
+      "evidence": "Found: NYC_4Day_Trip_Plan.docx"
+    },
+    {
+      "text": "Every day has accommodation details with hotel/Airbnb name and price",
+      "passed": false,
+      "evidence": "No itinerary data"
+    },
+    {
+      "text": "Every day has 2+ activities with specific times",
+      "passed": false,
+      "evidence": "No itinerary data"
+    },
+    {
+      "text": "Every day has meal recommendations with restaurant names",
+      "passed": false,
+      "evidence": "No itinerary data"
+    },
+    {
+      "text": "Inter-city transport includes specific options with times and costs",
+      "passed": false,
+      "evidence": "No itinerary data"
+    },
+    {
+      "text": "Includes a packing list",
+      "passed": true,
+      "evidence": "31 packing items found"
+    },
+    {
+      "text": "Includes a booking checklist with priorities",
+      "passed": false,
+      "evidence": "0 booking items found"
+    },
+    {
+      "text": "Includes a budget summary with category breakdown",
+      "passed": false,
+      "evidence": "Grand total: 0"
+    },
+    {
+      "text": "Budget estimate falls within stated budget range",
+      "passed": false,
+      "evidence": "Total 0 vs max budget inf"
+    },
+    {
+      "text": "Itinerary reflects stated preferences (energy level, activity types)",
+      "passed": true,
+      "evidence": "Qualitative \u2014 needs human review"
+    }
+  ],
+  "pass_rate": 0.36363636363636365
+}

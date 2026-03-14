@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "skill_name": "trip-planner",
+    "timestamp": "2026-03-12",
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_name": "japan-couple-10day",
+      "config": "with_skill",
+      "pass_rate": 1.0,
+      "passed": 11,
+      "total": 11,
+      "total_tokens": 119796,
+      "total_duration_seconds": 284.2
+    },
+    {
+      "eval_name": "japan-couple-10day",
+      "config": "without_skill",
+      "pass_rate": 0.73,
+      "passed": 8,
+      "total": 11,
+      "total_tokens": 128240,
+      "total_duration_seconds": 550.3
+    },
+    {
+      "eval_name": "italy-friends-7day",
+      "config": "with_skill",
+      "pass_rate": 1.0,
+      "passed": 11,
+      "total": 11,
+      "total_tokens": 93295,
+      "total_duration_seconds": 183.4
+    },
+    {
+      "eval_name": "italy-friends-7day",
+      "config": "without_skill",
+      "pass_rate": 0.55,
+      "passed": 6,
+      "total": 11,
+      "total_tokens": 98485,
+      "total_duration_seconds": 480.3
+    },
+    {
+      "eval_name": "nyc-solo-4day",
+      "config": "with_skill",
+      "pass_rate": 1.0,
+      "passed": 11,
+      "total": 11,
+      "total_tokens": 89551,
+      "total_duration_seconds": 150.6
+    },
+    {
+      "eval_name": "nyc-solo-4day",
+      "config": "without_skill",
+      "pass_rate": 0.36,
+      "passed": 4,
+      "total": 11,
+      "total_tokens": 109232,
+      "total_duration_seconds": 486.9
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": "1.00 ± 0.00",
+      "time_seconds": "206.1 ± 67.5",
+      "tokens": "100881 ± 15700"
+    },
+    "without_skill": {
+      "pass_rate": "0.55 ± 0.19",
+      "time_seconds": "505.8 ± 47.1",
+      "tokens": "111986 ± 15100"
+    },
+    "delta": {
+      "pass_rate": "+0.45",
+      "time_seconds": "-299.7",
+      "tokens": "-11105"
+    }
+  },
+  "notes": [
+    "With-skill runs achieved 100% avg pass rate vs 55% baseline — a +45% improvement",
+    "With-skill runs were 2.5x faster on average (206s vs 506s)",
+    "With-skill used fewer tokens on average (101K vs 112K)",
+    "Baseline struggled most with structured output format (packing lists, booking checklists, budget summaries)",
+    "The skill's JSON template drives consistent output structure across all test cases"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "trip_meta": {
+    "name": "",
+    "travelers": [],
+    "num_travelers": 1,
+    "dates": {
+      "start": "",
+      "end": ""
+    },
+    "num_days": 0,
+    "budget": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD",
+      "includes_flights": false
+    }
+  },
+  "preferences": {
+    "accommodation": "hotel",
+    "energy_level": "moderate",
+    "walking_tolerance": "high",
+    "activity_priorities": [],
+    "past_memories": "",
+    "notes": ""
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-01-01",
+      "location": "City Name",
+      "country": "Country",
+      "lat": 0.0,
+      "lng": 0.0,
+      "theme": "Day theme or title",
+      "neighborhood_note": "Brief description of the neighborhood character and what it's known for",
+      "accommodation": {
+        "name": "Hotel/Airbnb Name",
+        "type": "hotel",
+        "price_per_night": 150,
+        "currency": "USD",
+        "neighborhood": "Neighborhood",
+        "booking_platform": "Booking.com",
+        "booking_url": "",
+        "notes": "Why this place is recommended"
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Activity Name",
+          "description": "What makes this special, why you should go, and what to focus on while there. 2-3 sentences.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "url": "https://maps.google.com/... or https://www.japan-guide.com/...",
+          "category": "culture",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Restaurant Name",
+          "cuisine": "Local",
+          "price_range": "$$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "url": "https://maps.google.com/...",
+          "notes": "Why this restaurant was chosen and what to order",
+          "alternatives": [
+            {
+              "name": "Backup Restaurant Name",
+              "url": "https://maps.google.com/...",
+              "note": "Similar quality, shorter wait times"
+            }
+          ]
+        }
+      ],
+      "transport": {
+        "from_previous": "Previous City",
+        "mode": "train",
+        "details": "Take the 10:36 AM express train from Station A to Station B",
+        "alternative_times": ["11:05 AM", "12:30 PM"],
+        "duration": "2h 15m",
+        "cost": "$50",
+        "cost_value": 50,
+        "booking_required": true,
+        "booking_url": "",
+        "notes": "Buy tickets at station or online at..."
+      }
+    }
+  ],
+  "rain_alternatives": [
+    {
+      "city": "City Name",
+      "activities": [
+        {
+          "name": "Indoor Activity Name",
+          "description": "Why this is a great rainy-day option",
+          "url": "https://...",
+          "replaces_days": [1, 2, 3]
+        }
+      ]
+    }
+  ],
+  "swappable_activities": [
+    {
+      "name": "Activity That Didn't Make The Cut",
+      "description": "What makes this special and why it's worth considering",
+      "replaces": "Day 3 afternoon activity or Day 5 morning",
+      "duration": "2-3 hours",
+      "cost": "$20",
+      "url": "https://..."
+    }
+  ],
+  "arrival_guide": {
+    "airport_to_hotel": "Detailed instructions from airport to first accommodation",
+    "transit_card": "Which card to get, where to buy it, how to load it, what it covers",
+    "atm_cash": "Which ATMs accept foreign cards, how much cash to carry, cash vs card norms",
+    "sim_options": "eSIM recommendations, airport SIM counters, pocket WiFi rental",
+    "luggage_forwarding": "Relevant luggage forwarding services and how to use them (or empty string if not applicable)",
+    "key_phrases": [
+      {"local": "Konnichiwa", "english": "Hello", "pronunciation": "kohn-nee-chee-wah"},
+      {"local": "Arigatou gozaimasu", "english": "Thank you", "pronunciation": "ah-ree-gah-toh go-zai-mas"}
+    ]
+  },
+  "cultural_tips": [
+    {
+      "category": "Dining Etiquette",
+      "tips": [
+        "Specific tip about local dining customs"
+      ]
+    },
+    {
+      "category": "Public Transit",
+      "tips": [
+        "Specific tip about transit behavior"
+      ]
+    },
+    {
+      "category": "General Etiquette",
+      "tips": [
+        "Specific tip about local customs"
+      ]
+    }
+  ],
+  "packing_list": {
+    "essentials": [
+      "Passport (check expiry 6+ months out)",
+      "Travel insurance documents",
+      "Copies of bookings (digital + paper)",
+      "Credit/debit cards (notify bank of travel)",
+      "Local currency cash"
+    ],
+    "clothing": [],
+    "tech": [
+      "Phone + charger",
+      "Power adapter for destination",
+      "Portable battery pack"
+    ],
+    "toiletries": [
+      "Prescription medications",
+      "Sunscreen",
+      "Travel-size toiletries"
+    ],
+    "destination_specific": []
+  },
+  "booking_checklist": [
+    {
+      "item": "Flights",
+      "deadline": "ASAP",
+      "priority": "high",
+      "status": "pending",
+      "notes": "",
+      "url": ""
+    }
+  ],
+  "budget_summary": {
+    "accommodation_total": 0,
+    "transport_total": 0,
+    "activities_total": 0,
+    "food_total": 0,
+    "misc_total": 0,
+    "grand_total": 0,
+    "per_person": 0,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "skill_name": "trip-planner",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to plan a 10-day trip to Japan for me and my wife in late April 2026. We love food (especially street food and local specialties), temples and shrines, and wandering interesting neighborhoods. We're moderate energy — we like full days but need downtime in the afternoon. We walk a lot, no problem with 15K+ steps. We'd like to stay in nice hotels ($150-250/night range). Our total on-the-ground budget is $6,000-9,000 not including flights. My favorite travel memory is getting lost in Rome's Trastevere neighborhood and finding an amazing tiny restaurant — that sense of discovery is what we chase. We want to see Tokyo, Kyoto, and maybe Osaka or a rural area. Please plan the full trip including the Streamlit dashboard and final documents.",
+      "expected_output": "Complete trip itinerary for Japan covering Tokyo, Kyoto, and at least one other destination. Should include day-by-day plan with specific times, hotel recommendations, restaurant suggestions, transport details with train times, packing list, booking checklist, budget summary. Should generate trip_data.json, launch Streamlit, and produce .docx output.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Help me plan a relaxed 7-day trip to the Amalfi Coast and Rome for a group of 4 friends (all late 20s) in September 2026. We want a mix of beach time, incredible food, some historical sightseeing but nothing too intense. We're thinking Airbnbs for the vibe. Energy level is relaxed — we like slow mornings, long lunches, and evenings out. Moderate walking is fine but we don't want to be hiking all day. Top priorities are food, beach, nightlife, and city exploration. Budget is about $2,500-3,500 per person for everything on the ground. Best past trip memory: a sunset boat ride in Santorini with wine and friends — the combination of scenery, good company, and zero schedule was perfect. Plan the whole thing with dashboard and documents.",
+      "expected_output": "Complete 7-day Italy itinerary covering Amalfi Coast and Rome. Should reflect relaxed pace, Airbnb accommodations, food-focused recommendations, beach activities, specific transport between Amalfi and Rome. Should include evening/nightlife suggestions, group-friendly restaurants, budget tracking for 4 people.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need to plan a quick 4-day solo trip to New York City next month. I'm a huge museum and art person — MoMA, Met, Whitney, galleries in Chelsea. Also love great coffee shops and interesting neighborhoods to explore on foot. I'm high energy, can walk all day, don't need much downtime. I'd prefer a boutique hotel in Manhattan, budget around $2,000 total for everything including the hotel. No dietary restrictions, happy to eat anything. Best travel memory: spending an entire afternoon in the Uffizi in Florence, completely losing track of time. Create the full plan with documents.",
+      "expected_output": "Compact 4-day NYC itinerary focused on art and museums. Should include specific museum visit times and tips (skip-the-line, best days), gallery recommendations in Chelsea, neighborhood walking routes, coffee shop picks, boutique hotel options in Manhattan. High-energy pace with packed days. Budget-conscious given tight total budget."
+    }
+  ]
+}

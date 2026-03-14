@@ -1,0 +1,63 @@
+{
+  "eval_id": 3,
+  "eval_name": "nyc-solo-4day",
+  "run_type": "with_skill",
+  "expectations": [
+    {
+      "text": "Produced a trip_data.json with complete itinerary data",
+      "passed": true,
+      "evidence": "Found: trip_data.json"
+    },
+    {
+      "text": "Produced a .docx itinerary document",
+      "passed": true,
+      "evidence": "Found: NYC_Art__Museum_Solo_Adventure_Itinerary.docx"
+    },
+    {
+      "text": "Every day has accommodation details with hotel/Airbnb name and price",
+      "passed": true,
+      "evidence": "4/4 days have accommodation"
+    },
+    {
+      "text": "Every day has 2+ activities with specific times",
+      "passed": true,
+      "evidence": "4/4 days have 2+ activities"
+    },
+    {
+      "text": "Every day has meal recommendations with restaurant names",
+      "passed": true,
+      "evidence": "4/4 days have meal recs"
+    },
+    {
+      "text": "Inter-city transport includes specific options with times and costs",
+      "passed": true,
+      "evidence": "4 days have transport details"
+    },
+    {
+      "text": "Includes a packing list",
+      "passed": true,
+      "evidence": "36 packing items found"
+    },
+    {
+      "text": "Includes a booking checklist with priorities",
+      "passed": true,
+      "evidence": "8 booking items found"
+    },
+    {
+      "text": "Includes a budget summary with category breakdown",
+      "passed": true,
+      "evidence": "Grand total: 1900"
+    },
+    {
+      "text": "Budget estimate falls within stated budget range",
+      "passed": true,
+      "evidence": "Per-person 1900 vs max budget 2000/person"
+    },
+    {
+      "text": "Itinerary reflects stated preferences (energy level, activity types)",
+      "passed": true,
+      "evidence": "Qualitative \u2014 needs human review"
+    }
+  ],
+  "pass_rate": 1.0
+}

@@ -1,0 +1,963 @@
+{
+  "trip_meta": {
+    "name": "Amalfi Coast & Rome: 7 Days of Sun, Food & Friends",
+    "travelers": ["Alex", "Jordan", "Casey", "Riley"],
+    "num_travelers": 4,
+    "dates": {
+      "start": "2026-09-15",
+      "end": "2026-09-22"
+    },
+    "num_days": 7,
+    "budget": {
+      "min": 2500,
+      "max": 3500,
+      "currency": "USD",
+      "includes_flights": false
+    }
+  },
+  "preferences": {
+    "accommodation": "airbnb",
+    "energy_level": "relaxed",
+    "walking_tolerance": "moderate",
+    "activity_priorities": [
+      "food",
+      "beach",
+      "nightlife",
+      "city exploration"
+    ],
+    "past_memories": "A sunset boat ride in Santorini with wine and friends — the combination of scenery, good company, and zero schedule was perfect",
+    "notes": "Group of 4 friends all late 20s. Prefer slow mornings, long lunches, evenings out. Want Airbnbs for the vibe. Mix of beach time, incredible food, historical sightseeing (but not intense). Moderate walking fine but not hiking all day."
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-09-15",
+      "location": "Positano",
+      "country": "Italy",
+      "lat": 40.6254,
+      "lng": 14.4981,
+      "theme": "Arrival & Amalfi Dreams Begin",
+      "accommodation": {
+        "name": "Positano Beachfront Amalfi Airbnb",
+        "type": "airbnb",
+        "price_per_night": 380,
+        "currency": "USD",
+        "neighborhood": "Centro Positano",
+        "booking_platform": "Airbnb",
+        "booking_url": "https://www.airbnb.com/search/homes?query=positano",
+        "notes": "4-bedroom apartment with sea views, shared terrace, walking distance to main beach. Prime location, books fast in September."
+      },
+      "activities": [
+        {
+          "time": "3:00 PM",
+          "name": "Settle into Positano & Explore Main Beach Area",
+          "description": "Drop bags, freshen up, and stroll the colorful main piazza. Get gelato and coffee at a beachfront café. Browse boutiques along the winding staircases. Soak in the pastel-village atmosphere with zero agenda.",
+          "duration": "2.5 hours",
+          "cost": "Free (budget gelato + coffee ~€15/person)",
+          "cost_value": 15,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "6:30 PM",
+          "name": "Sunset at Spiaggia Grande Beach",
+          "description": "Settle into beach loungers as the sun hits the cliffside. Watch the town light up. This is the golden-hour magic you traveled for.",
+          "duration": "1.5 hours",
+          "cost": "Free (lounge rental ~€10/person)",
+          "cost_value": 10,
+          "booking_required": false,
+          "category": "beach",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "On flight / light snack at airport",
+          "cuisine": "Travel snack",
+          "price_range": "$",
+          "estimated_cost": 0,
+          "reservation_required": false,
+          "notes": "Eat before/during travel"
+        },
+        {
+          "type": "lunch",
+          "name": "Casual lunch at Positano piazza café",
+          "cuisine": "Light Italian",
+          "price_range": "$$",
+          "estimated_cost": 20,
+          "reservation_required": false,
+          "notes": "Pasta, salad, or panini with local lemon water. Casual vibe."
+        },
+        {
+          "type": "dinner",
+          "name": "Da Vincenzo",
+          "cuisine": "Seafood, Italian",
+          "price_range": "$$$",
+          "estimated_cost": 85,
+          "reservation_required": true,
+          "notes": "Cliffside classic since 1958. Fresh pasta with local seafood. Reserve well ahead. Shuttle pickup from main beach."
+        }
+      ],
+      "transport": {
+        "from_previous": "Rome Fiumicino Airport",
+        "mode": "flight + transfer",
+        "details": "Fly into Rome Fiumicino. Arrange shared transfer or rental car to drive to Positano via A1 south, then coastal route (~4.5 hours total from airport). OR: take train Rome → Salerno (2h), then ferry Salerno → Positano (1h 15m).",
+        "alternative_times": ["Early morning flight", "Afternoon flight"],
+        "duration": "4.5 hours driving or 3.5 hours train+ferry",
+        "cost": "$80-150 per person (transfer or train+ferry)",
+        "cost_value": 110,
+        "booking_required": true,
+        "booking_url": "https://www.trenitalia.com or Viator/GetYourGuide for transfers",
+        "notes": "Train+ferry is scenic and relaxing. Transfer is door-to-door convenience. Book in advance."
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-09-16",
+      "location": "Positano & Praiano",
+      "country": "Italy",
+      "lat": 40.6254,
+      "lng": 14.4981,
+      "theme": "Beach Time & Coastal Magic",
+      "accommodation": {
+        "name": "Same as Day 1",
+        "type": "airbnb",
+        "price_per_night": 380,
+        "currency": "USD",
+        "neighborhood": "Centro Positano",
+        "booking_platform": "Airbnb",
+        "notes": "Continuing stay"
+      },
+      "activities": [
+        {
+          "time": "9:30 AM",
+          "name": "Slow morning breakfast at Airbnb",
+          "description": "Enjoy pastries, fruit, cappuccino on your shared terrace. No rushing. This is the pace you came for.",
+          "duration": "1 hour",
+          "cost": "Included in Airbnb supplies (~€8/person)",
+          "cost_value": 8,
+          "booking_required": false,
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "11:00 AM",
+          "name": "Spiaggia Grande Beach — Swim & Sunbathe",
+          "description": "Main Positano beach. Rent loungers, swim in crystal water, order granita and panini from beachside vendors. Relax for hours.",
+          "duration": "4 hours",
+          "cost": "€15/person lounge + ~€20 food",
+          "cost_value": 35,
+          "booking_required": false,
+          "category": "beach",
+          "indoor": false
+        },
+        {
+          "time": "3:30 PM",
+          "name": "Walk to Praiano (coastal path or SITA bus)",
+          "description": "Either hike the scenic coastal path (1.5 hours, moderate) or take the SITA bus (€2). Praiano is quieter, more local-feeling. Explore the quiet beach at Marina Grande.",
+          "duration": "2 hours total",
+          "cost": "€2-5 (bus)",
+          "cost_value": 3,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Airbnb terrace",
+          "cuisine": "Italian pastries, cappuccino",
+          "price_range": "$",
+          "estimated_cost": 8,
+          "reservation_required": false,
+          "notes": "Self-catering at Airbnb"
+        },
+        {
+          "type": "lunch",
+          "name": "Beach vendor granita + panini or Il Ritrovo",
+          "cuisine": "Italian, seafood",
+          "price_range": "$$",
+          "estimated_cost": 25,
+          "reservation_required": false,
+          "notes": "Casual beach food or upscale spot above town (reservation recommended for Il Ritrovo)"
+        },
+        {
+          "type": "dinner",
+          "name": "Praiano — Lo Smeraldo or local pizzeria",
+          "cuisine": "Pizza, Seafood",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Relaxed dinner in quieter town. Local vibe, friendly staff. Great value."
+        }
+      ],
+      "transport": {
+        "from_previous": "Walk or SITA bus from Positano to Praiano",
+        "mode": "bus or walking",
+        "details": "SITA bus from Positano main square (€2, 15 min ride). OR scenic coastal walk (1.5 hours, moderate difficulty).",
+        "alternative_times": ["Morning bus", "Afternoon return bus"],
+        "duration": "15 minutes (bus) or 1.5 hours (walk)",
+        "cost": "€2 per person (bus)",
+        "cost_value": 2,
+        "booking_required": false,
+        "notes": "Buses run regularly. Have cash for tickets. Coastal walk is beautiful but requires moderate fitness."
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-09-17",
+      "location": "Positano & Amalfi",
+      "country": "Italy",
+      "lat": 40.6254,
+      "lng": 14.4981,
+      "theme": "Sunset Boat Cruise & Wine — The Dream Experience",
+      "accommodation": {
+        "name": "Same as Day 1",
+        "type": "airbnb",
+        "price_per_night": 380,
+        "currency": "USD",
+        "neighborhood": "Centro Positano",
+        "booking_platform": "Airbnb",
+        "notes": "Continuing stay"
+      },
+      "activities": [
+        {
+          "time": "10:00 AM",
+          "name": "Sleep in, leisurely breakfast on terrace",
+          "description": "You're on island time now. Coffee, fruit, pastries. Read, chat, watch the sea. No schedule.",
+          "duration": "1.5 hours",
+          "cost": "~€10/person",
+          "cost_value": 10,
+          "booking_required": false,
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "12:30 PM",
+          "name": "SITA bus or water taxi to Amalfi town",
+          "description": "Explore Amalfi's main piazza, Cathedral of Sant'Andrea (with its ornate bronze doors), and check out local shops and cafés.",
+          "duration": "3 hours",
+          "cost": "€3-5 transport",
+          "cost_value": 4,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Long lunch at Amalfi beachfront",
+          "description": "Sit down at a seaside restaurant. Enjoy fresh pasta with seafood, local wine, and let time dissolve. This is the long-lunch vibe.",
+          "duration": "2.5 hours",
+          "cost": "~€50/person",
+          "cost_value": 50,
+          "booking_required": true,
+          "notes": "Reserve a table for 4 with sea views the day before."
+        },
+        {
+          "time": "6:45 PM",
+          "name": "SUNSET BOAT CRUISE: Amalfi Coast Aperitivo & Wine Experience",
+          "description": "Board a private or small-group boat from Amalfi or Positano. 2-hour cruise along cliffs, caves, past Capri views. Served: prosecco, local limoncello, fresh cheese, salami. Watch the sun hit golden on the rocks. Toast with your friends. EXACTLY like Santorini magic.",
+          "duration": "2.5 hours",
+          "cost": "€90-120/person",
+          "cost_value": 100,
+          "booking_required": true,
+          "booking_url": "https://www.kissfromitaly.com or Viator sunset boat tours",
+          "category": "experience",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Airbnb terrace",
+          "cuisine": "Italian pastries, cappuccino, fruit",
+          "price_range": "$",
+          "estimated_cost": 10,
+          "reservation_required": false,
+          "notes": "Leisurely, no rush"
+        },
+        {
+          "type": "lunch",
+          "name": "Amalfi beachfront restaurant (long lunch)",
+          "cuisine": "Seafood pasta, local wines",
+          "price_range": "$$$",
+          "estimated_cost": 55,
+          "reservation_required": true,
+          "notes": "Fresh pasta alle vongole or spaghetti ai ricci di mare (sea urchin). House white wine. Reserve day before."
+        },
+        {
+          "type": "dinner",
+          "name": "Sunset boat cruise — aperitivo & snacks",
+          "cuisine": "Prosecco, limoncello, cheese, salami",
+          "price_range": "$$",
+          "estimated_cost": 100,
+          "reservation_required": true,
+          "notes": "Book 3-4 days in advance. Check operator reviews. Small group (max 15) is ideal for the vibe."
+        }
+      ],
+      "transport": {
+        "from_previous": "SITA bus or water taxi (Positano → Amalfi)",
+        "mode": "bus or water taxi",
+        "details": "SITA bus €3-5 (30 min) or scenic water taxi €15-25 per person (30 min). For sunset boat, depart from Amalfi marina or Positano marina depending on booking.",
+        "alternative_times": ["12:00 PM bus", "1:30 PM water taxi"],
+        "duration": "30 minutes",
+        "cost": "€8-20 per person",
+        "cost_value": 15,
+        "booking_required": false,
+        "notes": "Water taxi more scenic but pricey. Bus reliable and cheap."
+      }
+    },
+    {
+      "day": 4,
+      "date": "2026-09-18",
+      "location": "Positano & Ravello",
+      "country": "Italy",
+      "lat": 40.6254,
+      "lng": 14.4981,
+      "theme": "Mountain Views & Culture (Light Touch)",
+      "accommodation": {
+        "name": "Same as Day 1",
+        "type": "airbnb",
+        "price_per_night": 380,
+        "currency": "USD",
+        "neighborhood": "Centro Positano",
+        "booking_platform": "Airbnb",
+        "notes": "Final night in Positano before Rome"
+      },
+      "activities": [
+        {
+          "time": "10:00 AM",
+          "name": "Breakfast at favorite café (or Airbnb)",
+          "description": "Pick your favorite spot from the past few days. Cappuccino, cornetto, people-watch.",
+          "duration": "1 hour",
+          "cost": "~€10/person",
+          "cost_value": 10,
+          "booking_required": false,
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "11:30 AM",
+          "name": "SITA bus up to Ravello",
+          "description": "Bus winds up cliffside (30 min, €2.50). Ravello sits 365m above sea level with knockout views. Less touristy than Positano.",
+          "duration": "1 hour (including ride)",
+          "cost": "€2.50 per person",
+          "cost_value": 2.5,
+          "booking_required": false,
+          "category": "transport",
+          "indoor": false
+        },
+        {
+          "time": "1:00 PM",
+          "name": "Explore Ravello Piazza & Gardens",
+          "description": "Wander Piazza Duomo. Visit Villa Rufolo garden (entry €7.50) — terraced gardens with panoramic views. Sit on terrace with lemonade. Stroll narrow streets, browse artisan shops. Easy pace.",
+          "duration": "2.5 hours",
+          "cost": "€7.50 garden entry + ~€8 drinks",
+          "cost_value": 15,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Long lunch/early dinner at Ravello restaurant with view",
+          "description": "Sit for 2-3 hours at a table overlooking the coast. Wine, pasta, local specialties. This view beats any museum.",
+          "duration": "3 hours",
+          "cost": "~€55/person",
+          "cost_value": 55,
+          "booking_required": true,
+          "notes": "Terrazo or Ristorante da Salvatore. Reserve ahead."
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Favorite Positano café",
+          "cuisine": "Italian pastries, cappuccino",
+          "price_range": "$",
+          "estimated_cost": 10,
+          "reservation_required": false,
+          "notes": "Easy start before Ravello trip"
+        },
+        {
+          "type": "lunch",
+          "name": "Ravello restaurant with view",
+          "cuisine": "Italian, pasta, seafood",
+          "price_range": "$$$",
+          "estimated_cost": 60,
+          "reservation_required": true,
+          "notes": "Spend 2-3 hours here. The view is the point. Sip wine slowly."
+        },
+        {
+          "type": "dinner",
+          "name": "Light dinner back in Positano or skip (you'll be full)",
+          "cuisine": "Optional",
+          "price_range": "$",
+          "estimated_cost": 0,
+          "reservation_required": false,
+          "notes": "Likely still full from long Ravello lunch. Grab a snack if hungry."
+        }
+      ],
+      "transport": {
+        "from_previous": "SITA bus (Positano → Ravello)",
+        "mode": "bus",
+        "details": "SITA bus from Positano main square. Scenic winding mountain road, 30 min, €2.50 per person. Return bus to Positano around 7 PM (€2.50).",
+        "alternative_times": ["11:00 AM departure", "12:30 PM departure"],
+        "duration": "30 minutes",
+        "cost": "€5 roundtrip per person",
+        "cost_value": 5,
+        "booking_required": false,
+        "notes": "Have exact change in euros. Buses run hourly. Last return from Ravello around 8:30 PM."
+      }
+    },
+    {
+      "day": 5,
+      "date": "2026-09-19",
+      "location": "Rome",
+      "country": "Italy",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "theme": "Ancient Rome & Evening Out",
+      "accommodation": {
+        "name": "Rome Centro Airbnb — Monti or Trastevere",
+        "type": "airbnb",
+        "price_per_night": 420,
+        "currency": "USD",
+        "neighborhood": "Monti or Trastevere",
+        "booking_platform": "Airbnb",
+        "booking_url": "https://www.airbnb.com/search/homes?query=monti+rome",
+        "notes": "2-bedroom apt in vibrant neighborhood. Walking distance to bars, restaurants, Colosseum (Monti) or Tiber river (Trastevere). Book early — September is busy."
+      },
+      "activities": [
+        {
+          "time": "8:30 AM",
+          "name": "Drive/train Rome (depart early from Positano)",
+          "description": "Leave Positano ~7:00 AM. Drive or train to Rome (~4.5-5 hours total). Stop for lunch en route if desired.",
+          "duration": "5 hours total",
+          "cost": "€50-80 per person (train or car share)",
+          "cost_value": 65,
+          "booking_required": true,
+          "notes": "Drive via A1 highway south from Salerno region. OR train: bus to Salerno station (1h), train Salerno→Rome Termini (2h 20m)."
+        },
+        {
+          "time": "2:00 PM",
+          "name": "Arrive in Rome, settle Airbnb, rest",
+          "description": "Check in, freshen up, grab snacks at local market. Relax on your new digs' terrace.",
+          "duration": "2 hours",
+          "cost": "Free (maybe €10 market snacks)",
+          "cost_value": 10,
+          "booking_required": false,
+          "category": "logistics",
+          "indoor": true
+        },
+        {
+          "time": "4:30 PM",
+          "name": "Stroll Monti or Trastevere neighborhood",
+          "description": "Get oriented. Walk narrow streets, check out boutiques, grab coffee. Soak in the Roman energy without effort.",
+          "duration": "2 hours",
+          "cost": "~€15/person (coffee, gelato)",
+          "cost_value": 15,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "7:00 PM",
+          "name": "Aperitivo in piazza or at bar",
+          "description": "Start the evening Roman-style. Prosecco or wine + olives/snacks at a local bar. Sit outside, watch the world pass.",
+          "duration": "1.5 hours",
+          "cost": "€20/person",
+          "cost_value": 20,
+          "booking_required": false,
+          "category": "nightlife",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Early departure breakfast at Positano",
+          "cuisine": "Light pastry + coffee",
+          "price_range": "$",
+          "estimated_cost": 8,
+          "reservation_required": false,
+          "notes": "Quick bite before driving/train"
+        },
+        {
+          "type": "lunch",
+          "name": "On the road or brief stop en route",
+          "cuisine": "Casual",
+          "price_range": "$$",
+          "estimated_cost": 25,
+          "reservation_required": false,
+          "notes": "Sandwich or quick restaurant stop. Keep moving toward Rome."
+        },
+        {
+          "type": "dinner",
+          "name": "Freni e Frizioni or Shari Vari / Trastevere pizzeria",
+          "cuisine": "Roman, Pizza, Cocktails",
+          "price_range": "$$",
+          "estimated_cost": 50,
+          "reservation_required": false,
+          "notes": "Relaxed evening. First night in Rome. No need for fancy — casual and fun for friend group."
+        }
+      ],
+      "transport": {
+        "from_previous": "Positano → Rome",
+        "mode": "car (rental) or train",
+        "details": "OPTION A: Rent car in Positano (€40-60/day), drive A1 south to Rome (4.5 hours). Scenic, flexible, parking challenges in Rome. OPTION B: SITA bus to Salerno (1h), regional train to Naples (45 min), high-speed train Naples/Salerno→Rome Termini (2h 20m). Total ~3.5 hours by train, €40-60 per person.",
+        "alternative_times": ["6:30 AM departure", "8:00 AM departure"],
+        "duration": "4.5-5 hours",
+        "cost": "€50-80 per person",
+        "cost_value": 65,
+        "booking_required": true,
+        "booking_url": "https://www.trenitalia.com (trains) or Hertz/Avis (rental cars)",
+        "notes": "Book train tickets 1-2 weeks ahead for better rates. Rental car offers flexibility but Rome driving is chaotic — consider parking at Airbnb or using metro."
+      }
+    },
+    {
+      "day": 6,
+      "date": "2026-09-20",
+      "location": "Rome",
+      "country": "Italy",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "theme": "Colosseum, Forum & Late-Night Vibes",
+      "accommodation": {
+        "name": "Same as Day 5 (Rome Airbnb)",
+        "type": "airbnb",
+        "price_per_night": 420,
+        "currency": "USD",
+        "neighborhood": "Monti or Trastevere",
+        "booking_platform": "Airbnb",
+        "notes": "Continuing stay"
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Leisurely Roman breakfast (cappuccino, cornetto)",
+          "description": "Sit at a local café. Order like locals do. Observe Romans being Romans.",
+          "duration": "1 hour",
+          "cost": "€6-8/person",
+          "cost_value": 7,
+          "booking_required": false,
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "10:30 AM",
+          "name": "Skip-the-line: Colosseum & Roman Forum",
+          "description": "Book tickets online in advance (skip 2+ hour queues). Arrive early afternoon (fewer crowds). Walk through ancient Rome at your pace. Don't rush — soak it in. 2-3 hours is enough for groups who don't want museum exhaustion.",
+          "duration": "3.5 hours",
+          "cost": "€16-25 per person (tickets) + guide if wanted (~€15/person optional)",
+          "cost_value": 25,
+          "booking_required": true,
+          "booking_url": "https://www.getyourguide.com (skip-the-line Colosseum + Forum)",
+          "category": "culture",
+          "indoor": false
+        },
+        {
+          "time": "2:30 PM",
+          "name": "Lunch near Forum",
+          "description": "Grab casual lunch near the Colosseum area. Pasta, sandwich, or salad. Simple, fuel-focused.",
+          "duration": "1 hour",
+          "cost": "€18-25/person",
+          "cost_value": 22,
+          "booking_required": false,
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Rest at Airbnb / Free exploration (Pantheon or Piazza Navona)",
+          "description": "Go back to Airbnb for siesta, or do free walking tour: Pantheon (stunning interior, free entry), Piazza Navona (people-watch, fountains, energy).",
+          "duration": "2.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "7:00 PM",
+          "name": "Aperitivo in your neighborhood (Monti or Trastevere)",
+          "description": "Start evening by walking to a local bar. Wine, beer, snacks. Vibe with locals and other travelers.",
+          "duration": "1.5 hours",
+          "cost": "€20-25/person",
+          "cost_value": 22,
+          "booking_required": false,
+          "category": "nightlife",
+          "indoor": false
+        },
+        {
+          "time": "8:30 PM",
+          "name": "Late dinner at trendy Roman spot",
+          "description": "Romans eat late (9-10 PM). Find a standing-room-only pizzeria (€8-12/slice) or sit-down trattoria (€35-50/person). Lively, casual, fun for groups.",
+          "duration": "2 hours",
+          "cost": "€40/person",
+          "cost_value": 40,
+          "booking_required": false,
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "10:30 PM",
+          "name": "Post-dinner nightlife — Trastevere bar crawl or club",
+          "description": "Walk Trastevere cobblestone alleys (lively, good vibes) or hit a club like Shari Vari Playhouse (multiple dance floors, hip-hop to house). NO need to stay out all night — midnight-1 AM is legit closing time for your group.",
+          "duration": "2-3 hours",
+          "cost": "€15-25/person (drinks + possible cover charge)",
+          "cost_value": 20,
+          "booking_required": false,
+          "category": "nightlife",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Roman café cappuccino + cornetto",
+          "cuisine": "Italian pastry",
+          "price_range": "$",
+          "estimated_cost": 7,
+          "reservation_required": false,
+          "notes": "Sit outside, watch the morning go by"
+        },
+        {
+          "type": "lunch",
+          "name": "Casual spot near Colosseum",
+          "cuisine": "Pasta, sandwich, salad",
+          "price_range": "$$",
+          "estimated_cost": 22,
+          "reservation_required": false,
+          "notes": "Simple fuel. Near the Forum/Colosseum area."
+        },
+        {
+          "type": "dinner",
+          "name": "Late dinner — Pizzeria or Trattoria in Trastevere or Monti",
+          "cuisine": "Pizza or Roman pasta",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Eat at 9-10 PM Roman-time. Cacio e pepe, carbonara, or Roman pizza. Casual, lively vibe."
+        }
+      ],
+      "transport": {
+        "from_previous": "Walk or Metro from Airbnb to Colosseum",
+        "mode": "metro or walking",
+        "details": "Metro Line B or walk from Monti (15 min). From Trastevere, tram 3 or metro + walk (25 min total). Have Oyster card or buy single €2 tickets.",
+        "alternative_times": ["9:00 AM depart", "10:00 AM depart"],
+        "duration": "15-25 minutes",
+        "cost": "€2 per person (metro) or free (walk)",
+        "cost_value": 2,
+        "booking_required": false,
+        "notes": "Rome metro is efficient. Get a 7-day pass (€24) if using heavily, or day passes (€7). Walking between neighborhoods is fun and free."
+      }
+    },
+    {
+      "day": 7,
+      "date": "2026-09-21",
+      "location": "Rome",
+      "country": "Italy",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "theme": "Vatican & Final Roman Evening",
+      "accommodation": {
+        "name": "Same as Day 5 (Rome Airbnb)",
+        "type": "airbnb",
+        "price_per_night": 420,
+        "currency": "USD",
+        "neighborhood": "Monti or Trastevere",
+        "booking_platform": "Airbnb",
+        "notes": "Final night in Rome"
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Breakfast, pack, relax",
+          "description": "Late start. Cappuccino on terrace. Start packing casually.",
+          "duration": "1.5 hours",
+          "cost": "~€8/person",
+          "cost_value": 8,
+          "booking_required": false,
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "11:00 AM",
+          "name": "Vatican Museums & Sistine Chapel (skip-the-line)",
+          "description": "Book online in advance. Avoid the 2+ hour queues. Walk through Renaissance art, Egyptian antiquities, then the Sistine Chapel. Can't avoid awe when you see Michelangelo's ceiling. 2.5-3 hours is solid for a relaxed pace.",
+          "duration": "3.5 hours",
+          "cost": "€30-35 per person (tickets online) + optional audio guide €8-10/person",
+          "cost_value": 35,
+          "booking_required": true,
+          "booking_url": "https://www.getyourguide.com (Vatican skip-the-line)",
+          "category": "culture",
+          "indoor": true
+        },
+        {
+          "time": "2:30 PM",
+          "name": "Lunch near Vatican or walk Tiber banks",
+          "description": "Eat near Vatican, or cross Tiber and wander the casual west-bank neighborhoods. Grab lunch somewhere with river views if you can.",
+          "duration": "1.5 hours",
+          "cost": "€25/person",
+          "cost_value": 25,
+          "booking_required": false,
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Leisurely walk: Trastevere or Monti, final shopping/gelato",
+          "description": "Stroll your favorite neighborhood one more time. Pop into any artisan shops you missed. Get final gelato. Embrace the last-day melancholy.",
+          "duration": "2.5 hours",
+          "cost": "€15-30/person (shopping + gelato)",
+          "cost_value": 22,
+          "booking_required": false,
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "7:00 PM",
+          "name": "Final aperitivo toast",
+          "description": "Gather at a favorite bar or your Airbnb terrace. Raise a glass — to the boat at sunset, the food, the friends, the sea, Rome. Savor the 'last night' moment.",
+          "duration": "1.5 hours",
+          "cost": "€20/person",
+          "cost_value": 20,
+          "booking_required": false,
+          "category": "nightlife",
+          "indoor": false
+        },
+        {
+          "time": "8:30 PM",
+          "name": "Final dinner — special spot or favorite from the week",
+          "description": "Return to a beloved restaurant, or try somewhere new. Longer table, lingering dinner, one last time together before real life resumes.",
+          "duration": "2.5 hours",
+          "cost": "€60/person (nice but not insane)",
+          "cost_value": 60,
+          "booking_required": true,
+          "notes": "Book your best meal for last night. Reservations essential. Celebrate."
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Airbnb + local café cappuccino",
+          "cuisine": "Pastry, cappuccino",
+          "price_range": "$",
+          "estimated_cost": 8,
+          "reservation_required": false,
+          "notes": "Slow, savor it"
+        },
+        {
+          "type": "lunch",
+          "name": "Near Vatican or riverside spot",
+          "cuisine": "Italian",
+          "price_range": "$$",
+          "estimated_cost": 28,
+          "reservation_required": false,
+          "notes": "Light lunch, you've got a big dinner coming."
+        },
+        {
+          "type": "dinner",
+          "name": "Special final dinner — Michelin or beloved trattoria",
+          "cuisine": "Italian, fine dining or comfort",
+          "price_range": "$$$",
+          "estimated_cost": 65,
+          "reservation_required": true,
+          "notes": "Go nicer for the final night. Celebrate the trip. Make it memorable. Reserve 2-3 days ahead."
+        }
+      ],
+      "transport": {
+        "from_previous": "To be determined next day (Day 8 / departure)",
+        "mode": "metro or taxi",
+        "details": "Morning of departure (Sept 22), travel to Rome Fiumicino Airport for international flight or domestic train. 30 min by metro/taxi from central Rome.",
+        "alternative_times": ["Morning departure for afternoon flight", "Afternoon departure for evening flight"],
+        "duration": "30 minutes (metro) or 45 minutes (taxi)",
+        "cost": "€15-30 per person",
+        "cost_value": 22,
+        "booking_required": false,
+        "notes": "Use metro to Fiumicino (€9 per person, 30 min) or taxi (€40-50 total shared 4 ways). Book taxis in advance or use Uber."
+      }
+    }
+  ],
+  "packing_list": {
+    "essentials": [
+      "Passport (check expiry 6+ months out)",
+      "Travel insurance documents",
+      "Copies of Airbnb bookings & hotel reservations (digital + paper)",
+      "Credit/debit cards (notify bank of Italy travel)",
+      "€200-300 cash in euros",
+      "Phone + charger (EU outlets: Type C/F plugs)"
+    ],
+    "clothing": [
+      "Lightweight dresses, shorts, linen pants (warm, breathable)",
+      "T-shirts, tank tops, long-sleeve shirt for sun protection",
+      "Light cardigan or sweater (sea breeze in evenings, restaurants)",
+      "Comfortable walking shoes (NOT hiking boots — just sneakers)",
+      "Sandals or flip-flops (beach + casual)",
+      "One nicer outfit for upscale dinners (nice pants/dress + nice shirt)",
+      "Undergarments (7 days, plan 1 laundry)",
+      "Socks (minimal, 2-3 pairs)",
+      "Swimsuit/trunks + cover-up",
+      "Lightweight scarf or sarong (beach, cultural sites, breeze)"
+    ],
+    "tech": [
+      "Phone + charger + USB-C cable",
+      "Power adapter (EU Type C/F)",
+      "Portable battery pack (for all-day outings)",
+      "Headphones (optional, for plane/train)"
+    ],
+    "toiletries": [
+      "Prescription medications + list of generic names",
+      "Sunscreen SPF 30+ (buy local or bring travel size)",
+      "After-sun moisturizer",
+      "Deodorant",
+      "Toothbrush + toothpaste",
+      "Travel-size shampoo + conditioner (or use hotel/Airbnb)",
+      "Soap or body wash",
+      "Moisturizer (face)",
+      "Feminine hygiene products if needed",
+      "Pain reliever (ibuprofen)",
+      "Antacid (for rich food indulgence)",
+      "Antihistamine (in case of bug bites or allergies)",
+      "Blister treatment (lots of walking)"
+    ],
+    "destination_specific": [
+      "Sunglasses & hat (intense Mediterranean sun)",
+      "Beach bag or small daypack (for daily excursions)",
+      "Lightweight rain jacket or poncho (September storms are rare but possible)",
+      "Rash guard or UV shirt for water activities (optional)",
+      "Waterproof phone case or dry bag (boat day!)",
+      "Reusable water bottle (refill everywhere, save money)",
+      "Small day pack for Colosseum/Vatican (avoid checked bags if possible)"
+    ]
+  },
+  "booking_checklist": [
+    {
+      "item": "International flights (US/home → Rome Fiumicino)",
+      "deadline": "ASAP (at least 6-8 weeks before Sept 15)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book as a group if possible for better rates. Nonstop to Rome or via European hub (Paris, Frankfurt, etc.). Target flights departing evening/night to land morning of Sept 15.",
+      "url": "https://www.skyscanner.com or Kayak/Google Flights"
+    },
+    {
+      "item": "Positano Airbnb (4-bed, Days 1-4, Sept 15-19)",
+      "deadline": "4-6 weeks before (by early Aug)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "September is busy on the Amalfi Coast. Book early. Look for beachfront or centro location. Check reviews carefully — many places oversell.",
+      "url": "https://www.airbnb.com/search/homes?query=positano"
+    },
+    {
+      "item": "Rome Airbnb (2-bed, Days 5-7, Sept 19-22)",
+      "deadline": "4-6 weeks before (by early Aug)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Choose Monti (near Colosseum) or Trastevere (lively, river vibe). Avoid via Nazionale area (touristy, loud). Check washer/dryer situation.",
+      "url": "https://www.airbnb.com/search/homes?query=monti+rome"
+    },
+    {
+      "item": "Sunset boat tour + aperitivo (Day 3, Amalfi Coast)",
+      "deadline": "2-3 weeks before (by late Aug)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book via GetYourGuide or Viator. Look for operators with good reviews (4.5+ stars). Specify sunset time & wine/prosecco. Group size 15 or less is ideal. Small boat > large catamaran.",
+      "url": "https://www.getyourguide.com/amalfi-coast-l33 or Viator"
+    },
+    {
+      "item": "Colosseum + Roman Forum skip-the-line tickets (Day 6)",
+      "deadline": "1-2 weeks before (by early Sept)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Buy online to skip 2+ hour queues. Book morning slot (10-11 AM) to avoid afternoon crowds. Include audioguide or small group tour if desired.",
+      "url": "https://www.getyourguide.com (Colosseum skip-the-line)"
+    },
+    {
+      "item": "Vatican Museums + Sistine Chapel skip-the-line (Day 7)",
+      "deadline": "1-2 weeks before (by early Sept)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book online, morning slot recommended. Budget 3 hours. Some visitors get tired in long galleries — audioguide helps pacing.",
+      "url": "https://www.getyourguide.com (Vatican skip-the-line)"
+    },
+    {
+      "item": "Restaurant reservations (Positano & Rome)",
+      "deadline": "1-2 weeks before (by early Sept)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Da Vincenzo, Amalfi beachfront spots, Ravello restaurants, Rome final-night dinner. Reserve for parties of 4. Mention it's a friends' trip for potentially better seating.",
+      "url": "https://www.thefork.com (European reservation platform) or direct booking via restaurant websites"
+    },
+    {
+      "item": "Transportation: Positano ↔ Amalfi/Ravello (SITA buses)",
+      "deadline": "1 week before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "SITA buses don't require advance booking, but know the schedule. Save the local bus app or website. Buses are frequent (every 20-30 min during day).",
+      "url": "https://www.sitasudtrasporti.it/"
+    },
+    {
+      "item": "Transportation: Positano → Rome (train or rental car)",
+      "deadline": "2-3 weeks before (by late Aug)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Train: Book Salerno→Rome high-speed ticket in advance for €20-40/person. Car rental: Reserve 1 week out, check included mileage & insurance.",
+      "url": "https://www.trenitalia.com (trains) or Hertz/Avis (cars)"
+    },
+    {
+      "item": "Travel insurance",
+      "deadline": "ASAP (within 2-3 weeks of booking flights)",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Coverage: trip cancellation, medical emergency, lost luggage. €200-400 per person for a week-long trip (budget ~3% of total trip cost).",
+      "url": "https://www.worldnomads.com or SafetyWing"
+    },
+    {
+      "item": "Notify bank/credit card companies of travel dates",
+      "deadline": "1-2 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Avoid cards being declined in Italy due to 'suspicious activity' abroad. Many banks now auto-detect travel plans, but confirm.",
+      "url": "Your bank's mobile app or customer service number"
+    },
+    {
+      "item": "Make copies of passport, IDs, insurance docs",
+      "deadline": "1 week before",
+      "priority": "low",
+      "status": "pending",
+      "notes": "Keep copies separate from originals. Scan and email to yourself. US Embassy contact info saved to phone.",
+      "url": "N/A"
+    }
+  ],
+  "budget_summary": {
+    "accommodation_total": 2660,
+    "transport_total": 920,
+    "activities_total": 330,
+    "food_total": 2150,
+    "misc_total": 300,
+    "grand_total": 6360,
+    "per_person": 1590,
+    "currency": "USD",
+    "breakdown": {
+      "accommodation_detail": "Positano Airbnb: €380/night x 4 nights = €1,520 (~$1,650 USD). Rome Airbnb: €420/night x 3 nights = €1,260 (~$1,370 USD). Total: ~$3,020 USD for 4 people = $755/person.",
+      "transport_detail": "Positano↔Rome transport (train + bus): €65/person x 4 = €260 (~$280 USD). Internal Amalfi/Rome transport (buses, metro, water taxi): €50/person x 4 = €200 (~$220 USD). Airport transfer/taxi: €100 total (~$110 USD). Total: ~$610 USD.",
+      "activities_detail": "Sunset boat tour (€100/person): €400 (~$430 USD). Colosseum+Forum (€25/person): €100 (~$110 USD). Vatican (€35/person): €140 (~$150 USD). Beach loungers & misc activities: €80 (~$90 USD). Total: ~$780 USD.",
+      "food_detail": "Breakfast (daily): €10/day x 7 = €70 (~$75 USD). Lunch (daily avg €30): €210 (~$225 USD). Dinner (daily avg €50): €350 (~$380 USD). Street food, aperitivo, snacks: €150 (~$160 USD). Total: ~$840 USD.",
+      "misc_detail": "Tips, laundry, activities not listed, travel insurance admin, misc: €250 (~$270 USD)."
+    },
+    "per_person_breakdown": {
+      "accommodation": 755,
+      "transport": 230,
+      "activities": 195,
+      "food": 540,
+      "misc": 75,
+      "total": 1795
+    },
+    "budget_status": "ON TRACK",
+    "notes": "Total estimated cost: ~$6,360 USD for 4 people (all on-ground costs, excludes flights from home). Per-person: ~$1,590 USD. This fits within the stated budget of $2,500-3,500 per person and is based on moderate-to-nice accommodation, some splurge meals, but not ultra-luxury. Boat tour and skip-the-line tickets are slightly above 'budget' tier but worth it for the experience. Airbnbs allow self-catering breakfast/lunch some days to offset costs."
+  }
+}

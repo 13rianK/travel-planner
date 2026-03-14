@@ -1,0 +1,1429 @@
+{
+  "trip_meta": {
+    "name": "Japan Discovery: Tokyo, Kyoto & Beyond",
+    "travelers": [
+      "Husband",
+      "Wife"
+    ],
+    "num_travelers": 2,
+    "dates": {
+      "start": "2026-04-21",
+      "end": "2026-05-01"
+    },
+    "num_days": 10,
+    "budget": {
+      "min": 6000,
+      "max": 9000,
+      "currency": "USD",
+      "includes_flights": false
+    }
+  },
+  "preferences": {
+    "accommodation": "hotel",
+    "energy_level": "moderate",
+    "walking_tolerance": "high",
+    "activity_priorities": [
+      "Food & culinary experiences",
+      "Temples & shrines",
+      "City exploration & neighborhoods",
+      "Local experiences & culture"
+    ],
+    "past_memories": "Getting lost in Rome's Trastevere neighborhood and finding an amazing tiny restaurant—that sense of discovery is what we chase.",
+    "notes": "Prefer $150-250/night hotels. 15K+ steps daily is fine. Want to wander interesting neighborhoods and find hidden gems. Need afternoon downtime for moderate energy level."
+  },
+  "itinerary": [
+    {
+      "day": 1,
+      "date": "2026-04-21",
+      "location": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "theme": "Arrival & Neighborhood Discovery",
+      "accommodation": {
+        "name": "Sotetsu Fresa Inn Ginza Nanachome",
+        "type": "hotel",
+        "price_per_night": 185,
+        "currency": "USD",
+        "neighborhood": "Ginza",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Excellent guest reviews (8.8/10). Central location with subway access. Modern, comfortable rooms with free WiFi. Close to galleries and upscale dining."
+      },
+      "activities": [
+        {
+          "time": "2:00 PM",
+          "name": "Arrival and Check-in",
+          "description": "Arrive at Narita/Haneda Airport. Travel to hotel via Narita Express train (60 min). Rest and settle into your base.",
+          "duration": "2 hours",
+          "cost": "$25",
+          "cost_value": 25,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": true
+        },
+        {
+          "time": "4:30 PM",
+          "name": "Ginza Gallery Hop",
+          "description": "Explore the art galleries in Ginza's side streets. Walk past luxury shops and discover smaller galleries showcasing contemporary Japanese art. Let serendipity guide you through the neighborhood.",
+          "duration": "1.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "art",
+          "indoor": false
+        },
+        {
+          "time": "6:00 PM",
+          "name": "Rest at Hotel",
+          "description": "Return to hotel for a rest. Manage jet lag with a light meal and early night.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Airport café",
+          "cuisine": "International",
+          "price_range": "$",
+          "estimated_cost": 8,
+          "reservation_required": false,
+          "notes": "Quick bite at Narita before heading to city"
+        },
+        {
+          "type": "lunch",
+          "name": "Mitsukoshi Depachika Food Court",
+          "cuisine": "Japanese/Mixed",
+          "price_range": "$$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "notes": "Department store basement food court in Ginza. Affordable, variety of options."
+        },
+        {
+          "type": "dinner",
+          "name": "Tsurutontan Ramen (Ginza)",
+          "cuisine": "Ramen",
+          "price_range": "$$",
+          "estimated_cost": 12,
+          "reservation_required": false,
+          "notes": "Casual ramen shop near hotel. Rich tonkotsu pork broth. No reservations needed."
+        }
+      ],
+      "transport": {
+        "from_previous": "International Airport",
+        "mode": "train",
+        "details": "Narita Express (N'EX) from Narita Airport Terminal 1/2 to Tokyo Station (60 min), then 5-minute walk or subway to hotel in Ginza.",
+        "alternative_times": [
+          "Keisei Skyliner: 60 min to Ueno (slightly faster)",
+          "Shared shuttle: flexible but slower"
+        ],
+        "duration": "1h 10m total",
+        "cost": "$25",
+        "cost_value": 25,
+        "booking_required": false,
+        "booking_url": "https://www.jreast.co.jp/e/",
+        "notes": "Buy N'EX ticket at airport arrival hall. No advance booking needed. Covers both travelers."
+      }
+    },
+    {
+      "day": 2,
+      "date": "2026-04-22",
+      "location": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "theme": "Asakusa Temples & Street Food Discovery",
+      "accommodation": {
+        "name": "Sotetsu Fresa Inn Ginza Nanachome",
+        "type": "hotel",
+        "price_per_night": 185,
+        "currency": "USD",
+        "neighborhood": "Ginza",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Same hotel. Comfortable base for exploring Tokyo neighborhoods."
+      },
+      "activities": [
+        {
+          "time": "8:30 AM",
+          "name": "Tsukiji Outer Market Breakfast",
+          "description": "Early morning visit to the legendary Tsukiji Outer Market. Explore over 300 shops selling fresh seafood, street snacks, and local specialties. Sample fresh uni, tamagoyaki, and seasonal produce.",
+          "duration": "2 hours",
+          "cost": "$20",
+          "cost_value": 20,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "11:00 AM",
+          "name": "Senso-ji Temple & Asakusa",
+          "description": "Historic 7th-century temple, Tokyo's oldest. Walk through the iconic red lantern gate (Kaminarimon), explore the temple grounds, and wander Nakamise-dori shopping street with traditional vendors selling souvenirs, crafts, and street food.",
+          "duration": "2.5 hours",
+          "cost": "Free entry",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "temples",
+          "indoor": false
+        },
+        {
+          "time": "1:30 PM",
+          "name": "Lunch in Asakusa",
+          "description": "Enjoy local favorites on Nakamise-dori street. Sample fresh tempura, dorayaki sweets, and local specialties from street vendors.",
+          "duration": "1 hour",
+          "cost": "$15",
+          "cost_value": 15,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Afternoon Rest & Exploration",
+          "description": "Slow afternoon. Explore backstreets of Asakusa, find a quiet cafe, people-watch, wander small galleries and shops. The discovery phase—exactly the feeling you chase.",
+          "duration": "2 hours",
+          "cost": "$10",
+          "cost_value": 10,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "exploration",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Chuka Soba Inoue (Tsukiji)",
+          "cuisine": "Ramen",
+          "price_range": "$$",
+          "estimated_cost": 10,
+          "reservation_required": false,
+          "notes": "Famous ramen shop at Tsukiji. Rich tonkotsu broth. Get there early for fresh noodles."
+        },
+        {
+          "type": "lunch",
+          "name": "Tenfusa Tempura (Asakusa)",
+          "cuisine": "Tempura",
+          "price_range": "$$",
+          "estimated_cost": 18,
+          "reservation_required": true,
+          "notes": "Fantastic tempura dining experience. Reservations recommended for lunch."
+        },
+        {
+          "type": "dinner",
+          "name": "Daikokuya Sushi (Asakusa)",
+          "cuisine": "Sushi/Seafood",
+          "price_range": "$$$",
+          "estimated_cost": 45,
+          "reservation_required": true,
+          "notes": "Small intimate sushi counter with Michelin recognition. Omakase experience. Reserve in advance."
+        }
+      ],
+      "transport": {
+        "from_previous": "Ginza Hotel",
+        "mode": "subway",
+        "details": "Take Ginza Line subway from Ginza Station to Asakusa Station (15 min, 200 yen per person). Return same line.",
+        "alternative_times": [
+          "Asakusa is very walkable (25 min walk from Ginza if you prefer)"
+        ],
+        "duration": "15 minutes",
+        "cost": "$2.50",
+        "cost_value": 2.50,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Buy SUICA card at station (rechargeable IC card for all public transport). Use it for entire trip."
+      }
+    },
+    {
+      "day": 3,
+      "date": "2026-04-23",
+      "location": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "theme": "Shibuya, Shinjuku & Urban Neighborhoods",
+      "accommodation": {
+        "name": "Sotetsu Fresa Inn Ginza Nanachome",
+        "type": "hotel",
+        "price_per_night": 185,
+        "currency": "USD",
+        "neighborhood": "Ginza",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Base for Day 3. Convenient central location."
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Shibuya Crossing & Neighborhood Exploration",
+          "description": "Experience the world's busiest intersection. Walk the narrow streets of Center Gai, explore hidden alleys, vintage shops, and tiny restaurants tucked between buildings. This is discovery in action.",
+          "duration": "2.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "city_exploration",
+          "indoor": false
+        },
+        {
+          "time": "12:00 PM",
+          "name": "Meiji Shrine & Omotesando Walking",
+          "description": "Visit the peaceful Meiji Shrine, surrounded by forest. Walk through the serene grounds (UNESCO World Heritage site). Then explore Omotesando's upscale shopping district and architectural wonders.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "temples",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Afternoon Rest & Omotesando Cafes",
+          "description": "Relax at trendy cafes along Omotesando. Watch the flow of Tokyoites. This is your downtime window—just be in the moment.",
+          "duration": "2 hours",
+          "cost": "$15",
+          "cost_value": 15,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Hotel breakfast buffet",
+          "cuisine": "Japanese/International",
+          "price_range": "$$",
+          "estimated_cost": 20,
+          "reservation_required": false,
+          "notes": "Take advantage of hotel breakfast before heading out."
+        },
+        {
+          "type": "lunch",
+          "name": "Ichiran Ramen (Shibuya)",
+          "cuisine": "Ramen",
+          "price_range": "$$",
+          "estimated_cost": 11,
+          "reservation_required": false,
+          "notes": "Popular ramen chain with individual booths. Tonkotsu pork broth specialty."
+        },
+        {
+          "type": "dinner",
+          "name": "Omoide Yokocho (Shinjuku) - Yakitori",
+          "cuisine": "Yakitori (grilled chicken)",
+          "price_range": "$$",
+          "estimated_cost": 30,
+          "reservation_required": false,
+          "notes": "Famous alley with 60+ small yakitori joints. Pick one that looks good. Charcoal-grilled, intimate experience."
+        }
+      ],
+      "transport": {
+        "from_previous": "Ginza Hotel",
+        "mode": "subway",
+        "details": "JR Yamanote loop line from Ginza Station: Ginza → Shibuya (20 min, 200 yen). Then Shibuya → Shinjuku (15 min).",
+        "alternative_times": [
+          "Walk between some neighborhoods (Shibuya to Meiji Shrine ~10 min)"
+        ],
+        "duration": "35 minutes total transit",
+        "cost": "$3",
+        "cost_value": 3,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Use SUICA card for seamless transit. Very efficient subway system."
+      }
+    },
+    {
+      "day": 4,
+      "date": "2026-04-24",
+      "location": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0116,
+      "lng": 135.7681,
+      "theme": "Tokyo to Kyoto via Shinkansen",
+      "accommodation": {
+        "name": "TSUKIMI HOTEL",
+        "type": "hotel",
+        "price_per_night": 195,
+        "currency": "USD",
+        "neighborhood": "Gion (near Shijo Station)",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "10-minute walk from Gion Shijo Station. Air-conditioned rooms with Japanese aesthetics. Terrace area. Heart of traditional geisha district."
+      },
+      "activities": [
+        {
+          "time": "7:30 AM",
+          "name": "Final Tokyo Breakfast",
+          "description": "Quick breakfast at hotel or nearby convenience store before heading to station.",
+          "duration": "30 minutes",
+          "cost": "$8",
+          "cost_value": 8,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "9:00 AM",
+          "name": "Shinkansen Bullet Train to Kyoto",
+          "description": "Travel on the iconic Nozomi bullet train from Tokyo Station to Kyoto Station. World-class engineering, smooth ride, scenic countryside views of central Japan.",
+          "duration": "2h 15m",
+          "cost": "$140",
+          "cost_value": 140,
+          "booking_required": true,
+          "booking_url": "https://www.jr-central.co.jp/",
+          "category": "transport",
+          "indoor": true
+        },
+        {
+          "time": "12:00 PM",
+          "name": "Arrive Kyoto & Check-in",
+          "description": "Arrive Kyoto Station. Take local bus or taxi to Gion hotel (15 min, ~¥700). Check in and drop luggage.",
+          "duration": "1 hour",
+          "cost": "$8",
+          "cost_value": 8,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": false
+        },
+        {
+          "time": "1:30 PM",
+          "name": "Gion Neighborhood Exploration",
+          "description": "Wander the atmospheric stone-paved streets of Gion, Kyoto's famous geisha district. Explore traditional machiya houses, tiny shops, galleries, and museums. The essence of old Kyoto.",
+          "duration": "2.5 hours",
+          "cost": "$5",
+          "cost_value": 5,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "city_exploration",
+          "indoor": false
+        },
+        {
+          "time": "4:00 PM",
+          "name": "Rest at Hotel",
+          "description": "Afternoon downtime at hotel. Relax, freshen up, prepare for dinner.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Hotel breakfast or convenience store",
+          "cuisine": "Japanese/Light",
+          "price_range": "$",
+          "estimated_cost": 8,
+          "reservation_required": false,
+          "notes": "Quick bite before 9 AM train."
+        },
+        {
+          "type": "lunch",
+          "name": "Station bento or Shinkansen cafe car",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "notes": "Enjoy ekiben (station bento) on the train."
+        },
+        {
+          "type": "dinner",
+          "name": "Tsudaro (Gion)",
+          "cuisine": "Kaiseki",
+          "price_range": "$$$",
+          "estimated_cost": 85,
+          "reservation_required": true,
+          "notes": "Traditional kaiseki in a historic teahouse. Hanamikoji-dori. Reserve well in advance. Seasonal, multi-course experience."
+        }
+      ],
+      "transport": {
+        "from_previous": "Ginza, Tokyo",
+        "mode": "Shinkansen bullet train",
+        "details": "Nozomi train departures from Tokyo Station: 9:00 AM, 9:40 AM, 10:20 AM (many options). Takes 2h 15m to Kyoto Station. Reserved seat.",
+        "alternative_times": [
+          "8:36 AM (Nozomi)",
+          "10:00 AM (Nozomi)",
+          "11:00 AM (Hikari - slightly slower)"
+        ],
+        "duration": "2h 15m",
+        "cost": "$140",
+        "cost_value": 140,
+        "booking_required": true,
+        "booking_url": "https://www.jr-central.co.jp/",
+        "notes": "Book 1-2 weeks in advance. Reserved seat on Nozomi. Cover both travelers. Buy at ticket office or online. Navitime or hyperdia.com for schedules."
+      }
+    },
+    {
+      "day": 5,
+      "date": "2026-04-25",
+      "location": "Kyoto",
+      "country": "Japan",
+      "lat": 35.0116,
+      "lng": 135.7681,
+      "theme": "Temples, Shrines & Cherry Blossoms",
+      "accommodation": {
+        "name": "TSUKIMI HOTEL",
+        "type": "hotel",
+        "price_per_night": 195,
+        "currency": "USD",
+        "neighborhood": "Gion",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Day 2 in Gion. Perfect base for temple exploration."
+      },
+      "activities": [
+        {
+          "time": "8:30 AM",
+          "name": "Kiyomizu-dera Temple",
+          "description": "UNESCO World Heritage site famous for its wooden terrace jutting over the mountainside. April: peak cherry blossoms (late-blooming varieties). Breathtaking views of Kyoto. 1,200+ years old.",
+          "duration": "2 hours",
+          "cost": "¥1,500 (~$12)",
+          "cost_value": 12,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "temples",
+          "indoor": false
+        },
+        {
+          "time": "11:00 AM",
+          "name": "Sannenzaka & Ninenzaka Streets",
+          "description": "Historic shopping streets descending from Kiyomizu Temple. Traditional shops selling Kyoto specialties: shichimi spice, incense, beautiful crafts. Small galleries and tea shops tucked between buildings.",
+          "duration": "1.5 hours",
+          "cost": "$20",
+          "cost_value": 20,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "shopping",
+          "indoor": false
+        },
+        {
+          "time": "1:00 PM",
+          "name": "Lunch on Historic Streets",
+          "description": "Find a small restaurant or tea house on Sannenzaka or Ninenzaka. Local noodles, tofu specialties, matcha sweets.",
+          "duration": "1.5 hours",
+          "cost": "$18",
+          "cost_value": 18,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Afternoon Rest & Reflection",
+          "description": "Head back to Gion for afternoon break. Rest at hotel, visit small galleries, sit in quiet temples away from crowds.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Hotel breakfast",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 18,
+          "reservation_required": false,
+          "notes": "Start with energy for temple hiking."
+        },
+        {
+          "type": "lunch",
+          "name": "Local restaurant on Sannenzaka or Ninenzaka",
+          "cuisine": "Local Kyoto",
+          "price_range": "$$",
+          "estimated_cost": 18,
+          "reservation_required": false,
+          "notes": "Explore and choose as you wander. Lots of options."
+        },
+        {
+          "type": "dinner",
+          "name": "Gion Karyo",
+          "cuisine": "Kaiseki",
+          "price_range": "$$$",
+          "estimated_cost": 95,
+          "reservation_required": true,
+          "notes": "Michelin-recognized kaiseki in the heart of Gion. Refined, seasonal. Reserve in advance."
+        }
+      ],
+      "transport": {
+        "from_previous": "Gion Hotel",
+        "mode": "Bus",
+        "details": "Take Kyoto Bus #100 or #101 from Gojo Station (near hotel) to Gojo-zaka stop for Kiyomizu Temple access (15 min, ¥230). Return same route.",
+        "alternative_times": [
+          "Taxi: ~¥1,500 each way if buses seem crowded"
+        ],
+        "duration": "15 minutes",
+        "cost": "$2",
+        "cost_value": 2,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Use SUICA card or buy single ticket. Get bus route maps at hotel."
+      }
+    },
+    {
+      "day": 6,
+      "date": "2026-04-26",
+      "location": "Kyoto - Arashiyama",
+      "country": "Japan",
+      "lat": 35.0161,
+      "lng": 135.6731,
+      "theme": "Arashiyama Bamboo Forest & Temples",
+      "accommodation": {
+        "name": "Homm Stay Nagi Arashiyama Kyoto",
+        "type": "hotel",
+        "price_per_night": 220,
+        "currency": "USD",
+        "neighborhood": "Arashiyama",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Boutique hotel in Arashiyama. Traditional charm with modern luxury. Walking distance to bamboo forest and temples. Better than commuting from Gion."
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Travel to Arashiyama",
+          "description": "Take train from Gion area to Arashiyama. Check into Homm Stay Nagi. Leave luggage, get oriented in this quieter, more laid-back neighborhood.",
+          "duration": "1.5 hours",
+          "cost": "$5",
+          "cost_value": 5,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": false
+        },
+        {
+          "time": "10:45 AM",
+          "name": "Arashiyama Bamboo Grove",
+          "description": "Walk through the iconic bamboo forest. Serene, towering bamboo stalks create an otherworldly atmosphere. Best visited early to avoid crowds. Walk slowly, breathe, be present.",
+          "duration": "1.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "nature",
+          "indoor": false
+        },
+        {
+          "time": "12:30 PM",
+          "name": "Tenryu-ji Temple & Garden",
+          "description": "UNESCO World Heritage Site. Head temple of Rinzai Zen sect. Spectacular garden views, serene atmosphere, walking paths. Much less crowded than Kiyomizu.",
+          "duration": "2 hours",
+          "cost": "¥900 (~$7)",
+          "cost_value": 7,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "temples",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Afternoon Rest in Arashiyama",
+          "description": "Relax at a local cafe. Your downtime window. Watch the Katsura River, sit in a garden, explore small galleries.",
+          "duration": "2 hours",
+          "cost": "$12",
+          "cost_value": 12,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Final Gion breakfast",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 16,
+          "reservation_required": false,
+          "notes": "Early meal before traveling to Arashiyama."
+        },
+        {
+          "type": "lunch",
+          "name": "Tofu/Yudofu restaurant near Tenryu-ji",
+          "cuisine": "Yudofu (simmered tofu)",
+          "price_range": "$$",
+          "estimated_cost": 22,
+          "reservation_required": false,
+          "notes": "Arashiyama is famous for yudofu. Silky tofu simmered in kombu broth. Multiple restaurants near temples."
+        },
+        {
+          "type": "dinner",
+          "name": "Shigetsu (within Tenryu-ji grounds)",
+          "cuisine": "Shojin Ryori (Buddhist vegetarian)",
+          "price_range": "$$$",
+          "estimated_cost": 65,
+          "reservation_required": true,
+          "notes": "Vegetarian haute cuisine within Tenryu-ji. Beautiful zen presentation. Reserve ahead. $30-70 range."
+        }
+      ],
+      "transport": {
+        "from_previous": "Gion, Kyoto",
+        "mode": "Train",
+        "details": "From Gojo Station, take Keifuku Arashiyama Line (Randen) directly to Arashiyama Station (20 min, ¥230). Or use Kyoto Bus #91. Homm Stay Nagi is 5-minute walk from station.",
+        "alternative_times": [
+          "Keihan Line + Randen combination: slightly longer but scenic",
+          "Taxi: ~¥3,000 if you have lots of luggage"
+        ],
+        "duration": "20-30 minutes",
+        "cost": "$2",
+        "cost_value": 2,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Very straightforward transit. The Randen tram is charming."
+      }
+    },
+    {
+      "day": 7,
+      "date": "2026-04-27",
+      "location": "Kyoto - Arashiyama & Surrounding Villages",
+      "country": "Japan",
+      "lat": 35.0161,
+      "lng": 135.6731,
+      "theme": "Rural Exploration & Local Culture",
+      "accommodation": {
+        "name": "Homm Stay Nagi Arashiyama Kyoto",
+        "type": "hotel",
+        "price_per_night": 220,
+        "currency": "USD",
+        "neighborhood": "Arashiyama",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Base for Day 7. Explore surrounding rural areas by day, return here for evening."
+      },
+      "activities": [
+        {
+          "time": "8:30 AM",
+          "name": "Kurama & Kibune Villages Day Trip",
+          "description": "30-minute scenic train ride north from central Kyoto to the mountain villages of Kurama and Kibune. Traditional rural Japan. Forested mountain paths, small shrines, mountain stream. Very little tourism infrastructure—this is discovery.",
+          "duration": "Full day excursion",
+          "cost": "$10",
+          "cost_value": 10,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "nature",
+          "indoor": false
+        },
+        {
+          "time": "10:00 AM",
+          "name": "Kurama Shrine & Forest Walks",
+          "description": "Hike forest paths around Kurama Shrine. Mountain air, peaceful atmosphere, wild nature. The opposite of urban density.",
+          "duration": "2.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "temples",
+          "indoor": false
+        },
+        {
+          "time": "1:00 PM",
+          "name": "Kibune Village Exploration",
+          "description": "Walk to nearby Kibune (30 min scenic walk). Traditional mountain village with old wooden houses, small shrine, mountain river. Stop at a small restaurant overlooking water.",
+          "duration": "2 hours",
+          "cost": "$5",
+          "cost_value": 5,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "3:30 PM",
+          "name": "Return to Arashiyama",
+          "description": "Take scenic train back to Arashiyama. Rest and freshen up at hotel.",
+          "duration": "1.5 hours",
+          "cost": "$5",
+          "cost_value": 5,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Hotel breakfast",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 16,
+          "reservation_required": false,
+          "notes": "Fuel up for mountain village exploration."
+        },
+        {
+          "type": "lunch",
+          "name": "Small restaurant in Kibune village",
+          "cuisine": "Local mountain food",
+          "price_range": "$$",
+          "estimated_cost": 20,
+          "reservation_required": false,
+          "notes": "Simple, local fare. Whatever looks good. Expect noodles, grilled fish, mountain vegetables."
+        },
+        {
+          "type": "dinner",
+          "name": "Kyo-Suiran (Arashiyama)",
+          "cuisine": "French-influenced Kaiseki",
+          "price_range": "$$$",
+          "estimated_cost": 75,
+          "reservation_required": true,
+          "notes": "Fusion of Japanese tradition and French cuisine. Aesthetic presentation. Reserve ahead."
+        }
+      ],
+      "transport": {
+        "from_previous": "Arashiyama",
+        "mode": "Train",
+        "details": "From central Kyoto or nearby: Take Eizan Line northbound from Yase-Yuen Station (30 min to Kurama). Walk between Kurama and Kibune (30 min). Return same route.",
+        "alternative_times": [
+          "Bus option: Kyoto Bus to Kurama (50 min but slower)",
+          "Taxi from Arashiyama: ~¥5,000 one way"
+        ],
+        "duration": "30 minutes train + hiking",
+        "cost": "$8",
+        "cost_value": 8,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Eizan Line is scenic. Get tickets at station. This is an excellent discovery day."
+      }
+    },
+    {
+      "day": 8,
+      "date": "2026-04-28",
+      "location": "Osaka",
+      "country": "Japan",
+      "lat": 34.6937,
+      "lng": 135.5023,
+      "theme": "Osaka Street Food & Castle",
+      "accommodation": {
+        "name": "Hotel Monterey Grasmere Osaka",
+        "type": "hotel",
+        "price_per_night": 165,
+        "currency": "USD",
+        "neighborhood": "Dotonbori",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Central Dotonbori location. Walking distance to food district. Good value. Near Namba Station."
+      },
+      "activities": [
+        {
+          "time": "9:00 AM",
+          "name": "Kyoto to Osaka via Shinkansen",
+          "description": "Take 15-minute Shinkansen from Kyoto to Shin Osaka Station. Marvel at Japanese rail technology. Arrive with energy to explore.",
+          "duration": "15 minutes",
+          "cost": "$28",
+          "cost_value": 28,
+          "booking_required": true,
+          "booking_url": "https://www.jr-central.co.jp/",
+          "category": "transport",
+          "indoor": true
+        },
+        {
+          "time": "10:30 AM",
+          "name": "Osaka Castle & Park",
+          "description": "Iconic castle with 8 towers, surrounded by beautiful gardens with 3,000+ cherry trees (late blooms in April). Explore grounds, climb to observation decks for city views.",
+          "duration": "2.5 hours",
+          "cost": "¥1,500 (~$12)",
+          "cost_value": 12,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "history",
+          "indoor": false
+        },
+        {
+          "time": "1:00 PM",
+          "name": "Lunch near Osaka Castle",
+          "description": "Casual lunch with park views. Okonomiyaki, takoyaki, local street food vendors.",
+          "duration": "1 hour",
+          "cost": "$15",
+          "cost_value": 15,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Travel to Dotonbori & Rest",
+          "description": "Travel from Osaka Castle to Dotonbori. Check into hotel. Rest before dinner exploration.",
+          "duration": "1.5 hours",
+          "cost": "$5",
+          "cost_value": 5,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Arashiyama hotel breakfast",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 16,
+          "reservation_required": false,
+          "notes": "Before heading to station."
+        },
+        {
+          "type": "lunch",
+          "name": "Street food near Osaka Castle",
+          "cuisine": "Local street food",
+          "price_range": "$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "notes": "Takoyaki, okonomiyaki, tamagoyaki from vendors."
+        },
+        {
+          "type": "dinner",
+          "name": "Dotonbori Street Food Tour",
+          "cuisine": "Mixed street food",
+          "price_range": "$$",
+          "estimated_cost": 40,
+          "reservation_required": false,
+          "notes": "Walk Dotonbori's neon-lit streets. Sample kushikatsu, takoyaki, okonomiyaki, mitarashi dango. Multiple small stalls and restaurants. Self-guided discovery dinner."
+        }
+      ],
+      "transport": {
+        "from_previous": "Arashiyama",
+        "mode": "Shinkansen",
+        "details": "From Kyoto Station to Shin Osaka Station on Tokaido Shinkansen (15 min, ~¥3,000 per person). Many departures hourly.",
+        "alternative_times": [
+          "9:13 AM (Nozomi)",
+          "9:40 AM (Nozomi)",
+          "10:00 AM (Nozomi)"
+        ],
+        "duration": "15 minutes",
+        "cost": "$28",
+        "cost_value": 28,
+        "booking_required": true,
+        "booking_url": "https://www.jr-central.co.jp/",
+        "notes": "Reserved seat. Fast, efficient. From Shin Osaka Station, take subway or taxi to Dotonbori (10 min, ~¥200)."
+      }
+    },
+    {
+      "day": 9,
+      "date": "2026-04-29",
+      "location": "Osaka",
+      "country": "Japan",
+      "lat": 34.6937,
+      "lng": 135.5023,
+      "theme": "Osaka Food & Markets Exploration",
+      "accommodation": {
+        "name": "Hotel Monterey Grasmere Osaka",
+        "type": "hotel",
+        "price_per_night": 165,
+        "currency": "USD",
+        "neighborhood": "Dotonbori",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Day 2 in Osaka. Base for exploring markets and neighborhoods."
+      },
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "name": "Kuromon Market ('Osaka's Kitchen')",
+          "description": "700+ meter covered market with 150+ vendors. Fresh seafood, produce, prepared street food. Vibrant, authentic Osaka. Sample fresh uni, grilled scallops, local specialties from stalls.",
+          "duration": "2.5 hours",
+          "cost": "$25",
+          "cost_value": 25,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "11:00 AM",
+          "name": "Shinsekai Neighborhood",
+          "description": "Pre-war neighborhood designed in 1912 with Paris inspiration. Tsutenkaku Tower landmark. Retro charm. Famous for kushikatsu (deep-fried skewers). Wander back streets, discover small shops.",
+          "duration": "2 hours",
+          "cost": "$10",
+          "cost_value": 10,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "1:30 PM",
+          "name": "Lunch in Shinsekai",
+          "description": "Kushikatsu lunch at one of the casual counter shops. Dip in sauce, eat piping hot. Authentic Osaka experience.",
+          "duration": "1.5 hours",
+          "cost": "$22",
+          "cost_value": 22,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "3:30 PM",
+          "name": "Afternoon Rest & Dotonbori Wandering",
+          "description": "Head back to hotel area. Rest. Later, evening stroll through neon-lit Dotonbori. Watch street vendors, street musicians, energy of the district.",
+          "duration": "2.5 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "relaxation",
+          "indoor": false
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Hotel breakfast",
+          "cuisine": "Japanese",
+          "price_range": "$$",
+          "estimated_cost": 16,
+          "reservation_required": false,
+          "notes": "Fuel up for market exploration."
+        },
+        {
+          "type": "lunch",
+          "name": "Kushikatsu (Shinsekai)",
+          "cuisine": "Fried skewers",
+          "price_range": "$$",
+          "estimated_cost": 22,
+          "reservation_required": false,
+          "notes": "Osaka specialty. Counter seating, casual. Multiple options from beef to vegetable to cheese."
+        },
+        {
+          "type": "dinner",
+          "name": "Okonomiyaki in Dotonbori",
+          "cuisine": "Okonomiyaki (savory pancake)",
+          "price_range": "$$",
+          "estimated_cost": 18,
+          "reservation_required": false,
+          "notes": "Watch chefs cook on teppan in front of you. Savory cabbage pancake with meat and seafood."
+        }
+      ],
+      "transport": {
+        "from_previous": "Hotel",
+        "mode": "Subway & Walking",
+        "details": "Kuromon Market: Take subway from Dotonbori area (Namba Station) on Midosuji Line to Nipponbashi (5 min, ¥200). Walk 5 minutes to market. Return same. Shinsekai: Walk from market or take taxi (¥1,000).",
+        "alternative_times": [
+          "Everything is accessible by walking ~30 min from hotel"
+        ],
+        "duration": "Varies, mostly walking",
+        "cost": "$3",
+        "cost_value": 3,
+        "booking_required": false,
+        "booking_url": "",
+        "notes": "Use SUICA. Very walkable neighborhood. Don't worry about exact routes—neighborhoods are interconnected."
+      }
+    },
+    {
+      "day": 10,
+      "date": "2026-04-30",
+      "location": "Osaka to Tokyo Return",
+      "country": "Japan",
+      "lat": 34.6937,
+      "lng": 135.5023,
+      "theme": "Final Osaka Moments & Return Journey",
+      "accommodation": {
+        "name": "Hotel Monterey Grasmere Osaka",
+        "type": "hotel",
+        "price_per_night": 165,
+        "currency": "USD",
+        "neighborhood": "Dotonbori",
+        "booking_platform": "Booking.com",
+        "booking_url": "https://www.booking.com",
+        "notes": "Final night in Japan. Early checkout for evening flight."
+      },
+      "activities": [
+        {
+          "time": "8:00 AM",
+          "name": "Final Osaka Breakfast",
+          "description": "Early breakfast at local ramen shop or okonomiyaki vendor. Last taste of Osaka's famous food scene.",
+          "duration": "1 hour",
+          "cost": "$15",
+          "cost_value": 15,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "food",
+          "indoor": true
+        },
+        {
+          "time": "9:30 AM",
+          "name": "Final Wandering & Souvenir Shopping",
+          "description": "Last stroll through Dotonbori or Shinsekai. Pick up final souvenirs, gifts, local snacks. Sit at a cafe, journal about your discoveries, soak it in.",
+          "duration": "2.5 hours",
+          "cost": "$30",
+          "cost_value": 30,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "exploration",
+          "indoor": false
+        },
+        {
+          "time": "12:30 PM",
+          "name": "Check out & Travel to Airport",
+          "description": "Check out of hotel. Head to Kansai International Airport (KIX). Travel time: ~60-75 minutes via airport limousine bus or train.",
+          "duration": "1.5 hours",
+          "cost": "$15",
+          "cost_value": 15,
+          "booking_required": true,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": false
+        },
+        {
+          "time": "3:00 PM",
+          "name": "Airport & Departure",
+          "description": "Check in for evening flight. Browse duty-free shops. Reflect on 10 magical days discovering hidden gems, tasting incredible food, finding serendipity in wandering.",
+          "duration": "2 hours",
+          "cost": "Free",
+          "cost_value": 0,
+          "booking_required": false,
+          "booking_url": "",
+          "category": "logistics",
+          "indoor": true
+        }
+      ],
+      "meals": [
+        {
+          "type": "breakfast",
+          "name": "Local ramen or okonomiyaki vendor",
+          "cuisine": "Local Osaka",
+          "price_range": "$$",
+          "estimated_cost": 15,
+          "reservation_required": false,
+          "notes": "Final meal in Japan. Savor it."
+        },
+        {
+          "type": "lunch",
+          "name": "Airport food court or gate area",
+          "cuisine": "Japanese/International",
+          "price_range": "$$",
+          "estimated_cost": 20,
+          "reservation_required": false,
+          "notes": "Grab something light at airport before flight."
+        },
+        {
+          "type": "dinner",
+          "name": "Airplane meal or night snack",
+          "cuisine": "In-flight",
+          "price_range": "$",
+          "estimated_cost": 0,
+          "reservation_required": false,
+          "notes": "Usually included with ticket on international flight."
+        }
+      ],
+      "transport": {
+        "from_previous": "Dotonbori Hotel, Osaka",
+        "mode": "Airport limousine bus or train",
+        "details": "Option 1 - Limousine Bus: Direct from near Dotonbori (many pickup points) to Kansai International Airport (KIX). 60-75 min, ¥2,800 per person. Option 2 - Train: JR Haruka Express from Shin Osaka Station to KIX (75 min, ¥3,600 per person).",
+        "alternative_times": [
+          "Limousine buses depart every 20-30 minutes",
+          "Train departures every 15 minutes"
+        ],
+        "duration": "60-75 minutes",
+        "cost": "$36",
+        "cost_value": 36,
+        "booking_required": false,
+        "booking_url": "https://www.kate.co.jp/ (limousine bus) or https://www.jr-haruka.jp/",
+        "notes": "Book limousine at hotel concierge or online in advance. Both are reliable. Arrive airport 3 hours before international departure."
+      }
+    }
+  ],
+  "packing_list": {
+    "essentials": [
+      "Passport (valid 6+ months beyond travel)",
+      "Travel insurance documents & policy number",
+      "Flight/train booking confirmations (digital + print)",
+      "Hotel confirmations (digital + print)",
+      "Credit/debit cards (notify bank of travel dates)",
+      "¥100,000-150,000 cash (Japan uses lots of cash)",
+      "International power adapter (Type A for Japan)",
+      "Phone charger & cable",
+      "Portable battery pack (for long sightseeing days)"
+    ],
+    "clothing": [
+      "Lightweight layers (April weather 10-20°C)",
+      "Comfortable walking shoes (broken in—you'll do 15K+ steps)",
+      "Comfortable casual sneakers (for temples, neighborhoods)",
+      "Lightweight pants/jeans (2-3 pairs)",
+      "Breathable tops (4-5 short/long sleeve)",
+      "Light sweater or fleece",
+      "Light rain jacket or packable rain poncho",
+      "Socks (7-8 pairs for daily changes)",
+      "Underwear (7-8 days worth or plan laundry)",
+      "Pajamas",
+      "Casual dress/nicer outfit (for kaiseki dinners)",
+      "Hat or cap (sun protection during sightseeing)",
+      "Sunglasses"
+    ],
+    "tech": [
+      "Phone + charger + international cable",
+      "Power bank (10,000+ mAh for all-day exploration)",
+      "Headphones (for travel)",
+      "Camera (if not using phone)",
+      "SUICA IC card or plan to buy at airport (all transit, small purchases)",
+      "Adaptor for 2-pin outlets if needed",
+      "Portable WiFi device or SIM card (optional, hotel WiFi usually sufficient)"
+    ],
+    "toiletries": [
+      "Prescription medications (bring full supply)",
+      "Sunscreen (SPF 30+)",
+      "Lip balm with SPF",
+      "Pain relievers (ibuprofen, acetaminophen)",
+      "Antacids & any digestive aids",
+      "Allergy/cold medicine",
+      "Anti-diarrhea medication",
+      "Travel-size shampoo/conditioner",
+      "Travel-size body wash/soap",
+      "Toothbrush & toothpaste",
+      "Deodorant",
+      "Any special skincare or acne products",
+      "Feminine hygiene products (hard to find if needed mid-trip)",
+      "Contact lenses + solution (if applicable)",
+      "Glasses (backup pair)",
+      "Nail clippers, tweezers",
+      "Small towel or washcloth (some hotels don't provide)"
+    ],
+    "destination_specific": [
+      "Modest clothing layer for temple visits (can cover shoulders/knees if needed)",
+      "Slip-on shoes (you'll remove shoes at temples & some restaurants)",
+      "Small backpack for daily exploration (15-20L)",
+      "Reusable water bottle (tap water is safe and excellent)",
+      "Small day pack for urban exploring",
+      "Laundry detergent packets (for small sink laundry mid-trip if needed)",
+      "Handkerchief or small towel (some bathrooms lack paper towels)",
+      "Foldable tote bag for market shopping (plastic bags often charged ¥3-5)",
+      "Lightweight compression bags (maximize luggage space)",
+      "Waterproof bag for rain or accidents (small one)"
+    ]
+  },
+  "booking_checklist": [
+    {
+      "item": "International Flights (home to Tokyo, Osaka to home)",
+      "deadline": "ASAP - 2-3 months advance",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book round-trip international flights. Look for flights arriving morning of April 21, departing evening of April 30. Expect $700-1,200 per person.",
+      "url": "https://www.google.com/flights"
+    },
+    {
+      "item": "Tokyo Hotel (Sotetsu Fresa Inn Ginza) - 3 nights (Apr 21-24)",
+      "deadline": "6-8 weeks before (by late Feb)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Book ASAP. Late April is peak season. $185/night for 3 nights = $555 total. Secure now.",
+      "url": "https://www.booking.com"
+    },
+    {
+      "item": "Kyoto Hotel (TSUKIMI HOTEL Gion) - 2 nights (Apr 24-26)",
+      "deadline": "6-8 weeks before",
+      "priority": "high",
+      "status": "pending",
+      "notes": "$195/night for 2 nights = $390 total. Prime location in Gion.",
+      "url": "https://www.booking.com"
+    },
+    {
+      "item": "Kyoto Hotel (Homm Stay Nagi Arashiyama) - 2 nights (Apr 26-28)",
+      "deadline": "6-8 weeks before",
+      "priority": "high",
+      "status": "pending",
+      "notes": "$220/night for 2 nights = $440 total. Boutique hotel in Arashiyama.",
+      "url": "https://www.booking.com"
+    },
+    {
+      "item": "Osaka Hotel (Hotel Monterey Grasmere) - 2 nights (Apr 28-30)",
+      "deadline": "6-8 weeks before",
+      "priority": "high",
+      "status": "pending",
+      "notes": "$165/night for 2 nights = $330 total. Great value in Dotonbori.",
+      "url": "https://www.booking.com"
+    },
+    {
+      "item": "Shinkansen Tokyo→Kyoto (Apr 24, 9:00 AM Nozomi)",
+      "deadline": "4-6 weeks before (by early March)",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Reserve Nozomi reserved seats. ~¥14,000/person ($105). Book via JR Central or at station.",
+      "url": "https://www.jr-central.co.jp/"
+    },
+    {
+      "item": "Shinkansen Kyoto→Osaka (Apr 28, 9:40 AM Nozomi)",
+      "deadline": "4-6 weeks before",
+      "priority": "high",
+      "status": "pending",
+      "notes": "15-minute express. ~¥3,000/person ($22). Multiple daily departures.",
+      "url": "https://www.jr-central.co.jp/"
+    },
+    {
+      "item": "Restaurant Reservation - Tsudaro (Gion, Kyoto) - Apr 24",
+      "deadline": "3-4 weeks before (mid-April)",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Kaiseki in historic teahouse. Dinner 6:00 PM. ~¥10,000/person ($75). Call or book via Table EX or Michelin Guide.",
+      "url": ""
+    },
+    {
+      "item": "Restaurant Reservation - Gion Karyo (Kyoto) - Apr 25",
+      "deadline": "3-4 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Michelin kaiseki. Dinner 6:00 PM. ~¥12,000/person ($90). Reserve via Michelin or Tabelog.",
+      "url": ""
+    },
+    {
+      "item": "Restaurant Reservation - Shigetsu (Tenryu-ji, Arashiyama) - Apr 26",
+      "deadline": "3-4 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Buddhist vegetarian (shojin ryori). Dinner 5:30 PM. ~¥5,000-7,000/person ($40-55). Reserve via temple website or email.",
+      "url": ""
+    },
+    {
+      "item": "Restaurant Reservation - Kyo-Suiran (Arashiyama) - Apr 27",
+      "deadline": "3-4 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "French-influenced kaiseki. Dinner 6:00 PM. ~¥9,000/person ($70). Elegant presentation.",
+      "url": ""
+    },
+    {
+      "item": "Airport Transfers (Narita to Tokyo Hotel & Osaka Hotel to KIX)",
+      "deadline": "2-3 weeks before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Narita Express (N'EX) $25/person one way. Limousine bus from Osaka $36/person. Or book online.",
+      "url": "https://www.jreast.co.jp/e/"
+    },
+    {
+      "item": "Japan Rail Pass (optional - skip if not needed)",
+      "deadline": "6-8 weeks before",
+      "priority": "low",
+      "status": "pending",
+      "notes": "At your usage level (Tokyo-Kyoto-Osaka), individual train tickets are cheaper. Skip JR Pass. Get point-to-point tickets instead.",
+      "url": ""
+    },
+    {
+      "item": "Travel Insurance",
+      "deadline": "ASAP - ideally within 14 days of first flight booking",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Get comprehensive coverage for medical, flight cancellation, trip delay. ~$200-300 for both travelers.",
+      "url": "https://www.worldnomads.com/"
+    },
+    {
+      "item": "Notify Bank/Credit Card Companies of Travel",
+      "deadline": "1-2 weeks before departure",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Tell your bank you're traveling Apr 21-30 in Japan to avoid card blocks.",
+      "url": ""
+    },
+    {
+      "item": "Download Offline Maps & Translation Apps",
+      "deadline": "1 week before",
+      "priority": "medium",
+      "status": "pending",
+      "notes": "Google Maps (offline), Google Translate, Suica/Pasmo transit app, Tabelog restaurant app.",
+      "url": ""
+    },
+    {
+      "item": "Check Passport Expiry",
+      "deadline": "ASAP",
+      "priority": "high",
+      "status": "pending",
+      "notes": "Japan requires 6+ months validity. Verify both travelers' passports are valid through October 2026.",
+      "url": ""
+    },
+    {
+      "item": "Temple Etiquette & Local Customs Research",
+      "deadline": "1-2 weeks before",
+      "priority": "low",
+      "status": "pending",
+      "notes": "Brief review: remove shoes at temples, quiet voices, photography rules vary. Learn a few Japanese phrases.",
+      "url": ""
+    }
+  ],
+  "budget_summary": {
+    "accommodation_total": 2115,
+    "transport_total": 318,
+    "activities_total": 130,
+    "food_total": 2335,
+    "misc_total": 200,
+    "grand_total": 5098,
+    "per_person": 2549,
+    "currency": "USD",
+    "breakdown": {
+      "accommodation": {
+        "Tokyo (3 nights @ $185/night)": 555,
+        "Kyoto Gion (2 nights @ $195/night)": 390,
+        "Kyoto Arashiyama (2 nights @ $220/night)": 440,
+        "Osaka (2 nights @ $165/night)": 330,
+        "total_per_person": 1058.75,
+        "total_both": 2117.50,
+        "note": "Well within $150-250/night budget. Total for both travelers: $2,115"
+      },
+      "transport": {
+        "Narita Express to Tokyo (both travelers)": 50,
+        "Local transit (Tokyo/Kyoto/Osaka - SUICA card)": 20,
+        "Tokyo-Kyoto Shinkansen": 210,
+        "Kyoto-Osaka Shinkansen": 56,
+        "Osaka-Airport limousine": 72,
+        "airport transfers and taxis": 50,
+        "total_both": 318,
+        "note": "Efficient rail system keeps costs low"
+      },
+      "activities": {
+        "Kiyomizu-dera entry": 12,
+        "Tenryu-ji entry": 7,
+        "Osaka Castle entry": 12,
+        "Temples, museums, minor fees": 30,
+        "Misc activities & exploration": 69,
+        "total_both": 130,
+        "note": "Many temples are free or low-cost"
+      },
+      "food": {
+        "Breakfast average $15-18/person/day (10 days)": 350,
+        "Lunch average $15-25/person/day (10 days)": 400,
+        "Dinner average $35-95/person/day (mix of casual & kaiseki) (10 days)": 1500,
+        "Street food, snacks, cafe time": 85,
+        "total_per_person": 1167.50,
+        "total_both": 2335,
+        "note": "Food-focused trip. Mix of luxury (kaiseki) and budget street food. Japan's food is exceptional value."
+      },
+      "misc": {
+        "SUICA card deposit": 30,
+        "Tips & services (not expected in Japan but contingency)": 50,
+        "Souvenir shopping": 100,
+        "Contingency & incidentals": 20,
+        "total_both": 200
+      }
+    },
+    "summary_analysis": {
+      "total_on_ground": 5098,
+      "per_person_on_ground": 2549,
+      "user_budget_range": "6000-9000",
+      "status": "WELL WITHIN BUDGET",
+      "note": "This itinerary comes to ~$5,098 for both travelers on-ground costs (not including flights). You have $6,000-9,000 budget, so you're WELL under budget. You can splurge on extra kaiseki dinners, nicer hotels if you prefer, or save for flights. The itinerary as designed is economical while hitting all your priorities: food, temples, neighborhoods, and discovery."
+    }
+  }
+}
